@@ -98,7 +98,3 @@ To score one row, use `--row-json` in place of `--csv`. For example, in PowerShe
 ```powershell
 supervised-learning-agent predict sample-demo --row-json '{"signal":44,"region":"west","activity":9}'
 ```
-
-## Publish the repo
-
-Publish the folder containing `pyproject.toml`, the `supervised_learning_agent` source folder, `example`, and this README. The included example CSVs are synthetic. The `.gitignore` excludes `Data`, local model weights, trained agents, the virtual environment, and generated reports.
