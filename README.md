@@ -2,6 +2,20 @@
 
 Train a classification agent on a labeled CSV, score new rows, and export metrics. The CLI uses a local LangGraph harness to call a local MCP server. TabPFN runs on your computer. After setup, the demo works offline.
 
+## What this solves
+
+When you already have labeled rows in a CSV, such as invoices marked for fraud, you still need to check the data, estimate how well predictions generalize, and score new rows the same way each time. This tool turns those steps into three local commands.
+
+- `create` checks the CSV, sets up a named classifier, and evaluates it on labeled rows held aside for testing.
+- `predict` scores one row or a batch and adds a predicted class and class probabilities to the batch CSV.
+- `metrics` exports the test results and latest batch counts to a two-column CSV. Measuring accuracy on the latest batch requires its actual labels.
+
+## How TabPFN works
+
+TabPFN is a **prior-data fitted network**. During pretraining, a transformer sees many supervised learning tasks drawn from a distribution of mostly synthetic tables. In each task, it sees some rows with labels and learns to assign high probability to the correct labels of other rows. The distribution used to generate those tasks is the **prior**. It determines which kinds of patterns the model practices before it sees your data. [Molnar, *Tabular Foundation Models*, chapters 3–5 (PDF)](https://tabularfoundationmodels.com/downloads/tabular-foundation-models-christoph-molnar-A4.pdf#page=15)
+
+When you score a new row, TabPFN uses your labeled examples as context and returns a probability for each class. This is **in-context learning**. In Bayesian terms, the model approximates the distribution of possible labels given the new row's features and the labeled examples. In this CLI, `create` prepares and saves that context and evaluates the classifier. TabPFN's pretrained weights stay fixed throughout. [Molnar, *Tabular Foundation Models*, chapters 3–4 (PDF)](https://tabularfoundationmodels.com/downloads/tabular-foundation-models-christoph-molnar-A4.pdf#page=17)
+
 ## 1. Download and open the project
 
 1. On GitHub, choose **Code → Download ZIP**.
