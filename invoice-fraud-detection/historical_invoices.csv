@@ -1,0 +1,975 @@
+invoice_number,invoice_date,vendor_name,vendor_country,po_number,payment_terms,line_number,description,item_category,quantity,unit_price,line_amount,tax_amount,is_fraud
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,1,Travel item 153,Travel,1,466.85,466.85,60.69,0
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,2,Travel item 604,Travel,4,492.92,1971.68,256.32,0
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,3,Travel item 495,Travel,1,293.62,293.62,38.17,0
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,4,Logistics item 293,Logistics,8,55.88,447.04,58.12,0
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,5,Travel item 606,Travel,4,311.57,1246.28,162.02,0
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,6,IT Hardware item 984,IT Hardware,4,537.77,2151.08,279.64,0
+INV-100001,8/24/2025,IT Partners 17 Ltd,IN,PO-61077,30,1,IT Hardware item 747,IT Hardware,1,1389.21,1389.21,250.06,0
+INV-100002,5/18/2025,Global Solutions Group 3,PA,PO-56718,7,1,IT Hardware item 939,IT Hardware,2,5380.26,10760.52,0,1
+INV-100002,5/18/2025,Global Solutions Group 3,PA,PO-56718,7,2,IT Hardware item 918,IT Hardware,4,708.05,2832.2,0,0
+INV-100002,5/18/2025,Global Solutions Group 3,PA,PO-56718,7,3,IT Hardware item 426,IT Hardware,1,4884.45,4884.45,0,1
+INV-100002,5/18/2025,Global Solutions Group 3,PA,PO-56718,7,4,IT Hardware item 563,IT Hardware,7,549.09,3843.63,0,0
+INV-100002,5/18/2025,Global Solutions Group 3,PA,PO-56718,7,5,IT Hardware item 656,IT Hardware,7,597.13,4179.91,0,0
+INV-100002,5/18/2025,Global Solutions Group 3,PA,PO-56718,7,6,IT Hardware item 458,IT Hardware,7,597.13,4179.91,0,1
+INV-100002,5/18/2025,Global Solutions Group 3,PA,PO-56718,7,7,IT Hardware item 470,IT Hardware,5,1781.29,8906.45,0,0
+INV-100002,5/18/2025,Global Solutions Group 3,PA,PO-56718,7,8,IT Hardware item 671,IT Hardware,4,914.47,3657.88,0,0
+INV-100003,9/22/2025,Consulting Partners 28 Ltd,US,PO-88991,60,1,Consulting item 923,Consulting,35,131.53,4603.55,322.25,0
+INV-100003,9/22/2025,Consulting Partners 28 Ltd,US,PO-88991,60,2,Consulting item 203,Consulting,42,118.46,4975.32,348.27,0
+INV-100003,9/22/2025,Consulting Partners 28 Ltd,US,PO-88991,60,3,Consulting item 709,Consulting,52,184.33,9585.16,670.96,0
+INV-100003,9/22/2025,Consulting Partners 28 Ltd,US,PO-88991,60,4,Consulting item 784,Consulting,42,123.69,5194.98,363.65,0
+INV-100003,9/22/2025,Consulting Partners 28 Ltd,US,PO-88991,60,5,Consulting item 616,Consulting,26,210.49,5472.74,383.09,0
+INV-100003,9/22/2025,Consulting Partners 28 Ltd,US,PO-88991,60,6,Consulting item 372,Consulting,42,98.89,4153.38,290.74,0
+INV-100004,5/24/2025,Logistics Partners 13 Ltd,CA,PO-84565,60,1,Consulting item 277,Consulting,43,81.01,3483.43,452.85,0
+INV-100004,5/24/2025,Logistics Partners 13 Ltd,CA,PO-84565,60,2,Logistics item 716,Logistics,11,121.93,1341.23,174.36,0
+INV-100004,5/24/2025,Logistics Partners 13 Ltd,CA,PO-84565,60,3,Logistics item 822,Logistics,6,49.43,296.58,38.56,0
+INV-100004,5/24/2025,Logistics Partners 13 Ltd,CA,PO-84565,60,4,Logistics item 892,Logistics,9,303.41,2730.69,354.99,0
+INV-100004,5/24/2025,Logistics Partners 13 Ltd,CA,PO-84565,60,5,Logistics item 510,Logistics,9,140.6,1265.4,164.5,0
+INV-100004,5/24/2025,Logistics Partners 13 Ltd,CA,PO-84565,60,6,Logistics item 695,Logistics,9,179.96,1619.64,210.55,0
+INV-100004,5/24/2025,Logistics Partners 13 Ltd,CA,PO-84565,60,7,Logistics item 585,Logistics,10,12.8,128,16.64,0
+INV-100005,7/11/2025,Facilities Partners 31 Ltd,CA,PO-36972,15,1,Facilities item 786,Facilities,1,235.7,235.7,30.64,0
+INV-100005,7/11/2025,Facilities Partners 31 Ltd,CA,PO-36972,15,2,Travel item 342,Travel,2,176.67,353.34,45.93,0
+INV-100005,7/11/2025,Facilities Partners 31 Ltd,CA,PO-36972,15,3,Facilities item 579,Facilities,4,222.22,888.88,115.55,0
+INV-100005,7/11/2025,Facilities Partners 31 Ltd,CA,PO-36972,15,4,Facilities item 842,Facilities,3,39.27,117.81,15.32,0
+INV-100005,7/11/2025,Facilities Partners 31 Ltd,CA,PO-36972,15,5,Facilities item 149,Facilities,3,215.99,647.97,84.24,0
+INV-100005,7/11/2025,Facilities Partners 31 Ltd,CA,PO-36972,15,6,Facilities item 818,Facilities,8,68.6,548.8,71.34,0
+INV-100005,7/11/2025,Facilities Partners 31 Ltd,CA,PO-36972,15,7,Facilities item 407,Facilities,2,361.04,722.08,93.87,0
+INV-100005,7/11/2025,Facilities Partners 31 Ltd,CA,PO-36972,15,8,Facilities item 859,Facilities,6,256.54,1539.24,200.1,0
+INV-100006,11/24/2025,Facilities Partners 38 Ltd,IN,PO-23318,60,1,Marketing item 260,Marketing,1,1055.36,1055.36,189.96,0
+INV-100006,11/24/2025,Facilities Partners 38 Ltd,IN,PO-23318,60,2,Facilities item 258,Facilities,5,279.78,1398.9,251.8,0
+INV-100007,1/11/2025,Marketing Partners 07 Ltd,US,PO-38242,30,1,Marketing item 747,Marketing,3,1579.85,4739.55,331.77,0
+INV-100008,3/16/2025,Facilities Partners 30 Ltd,GB,,15,1,Facilities item 248,Facilities,3,689.11,2067.33,413.47,0
+INV-100008,3/16/2025,Facilities Partners 30 Ltd,GB,,15,2,Facilities item 702,Facilities,5,284.32,1421.6,284.32,0
+INV-100008,3/16/2025,Facilities Partners 30 Ltd,GB,,15,3,Consulting item 261,Consulting,53,151.76,8043.28,1608.66,0
+INV-100008,3/16/2025,Facilities Partners 30 Ltd,GB,,15,4,Marketing item 286,Marketing,2,589.96,1179.92,235.98,0
+INV-100008,3/16/2025,Facilities Partners 30 Ltd,GB,,15,5,Facilities item 921,Facilities,1,1188.46,1188.46,237.69,0
+INV-100009,2/3/2025,Office Partners 19 Ltd,DE,PO-98879,60,1,Office Supplies item 404,Office Supplies,22,39.14,861.08,163.61,0
+INV-100009,2/3/2025,Office Partners 19 Ltd,DE,PO-98879,60,2,Office Supplies item 371,Office Supplies,21,18.56,389.76,74.05,0
+INV-100009,2/3/2025,Office Partners 19 Ltd,DE,PO-98879,60,3,Facilities item 239,Facilities,4,284.72,1138.88,216.39,0
+INV-100009,2/3/2025,Office Partners 19 Ltd,DE,PO-98879,60,4,Office Supplies item 102,Office Supplies,19,37.24,707.56,134.44,0
+INV-100009,2/3/2025,Office Partners 19 Ltd,DE,PO-98879,60,5,Office Supplies item 722,Office Supplies,22,45.09,991.98,188.48,0
+INV-100009,2/3/2025,Office Partners 19 Ltd,DE,PO-98879,60,6,Office Supplies item 149,Office Supplies,20,16.82,336.4,63.92,0
+INV-100009,2/3/2025,Office Partners 19 Ltd,DE,PO-98879,60,7,Office Supplies item 747,Office Supplies,12,36.24,434.88,82.63,0
+INV-100010,11/4/2025,Travel Partners 02 Ltd,US,PO-13564,15,1,Travel item 667,Travel,1,201.06,201.06,14.07,0
+INV-100010,11/4/2025,Travel Partners 02 Ltd,US,PO-13564,15,2,Travel item 850,Travel,1,320.89,320.89,22.46,0
+INV-100010,11/4/2025,Travel Partners 02 Ltd,US,PO-13564,15,3,Travel item 774,Travel,4,183.78,735.12,51.46,0
+INV-100010,11/4/2025,Travel Partners 02 Ltd,US,PO-13564,15,4,Travel item 480,Travel,3,210.1,630.3,44.12,0
+INV-100010,11/4/2025,Travel Partners 02 Ltd,US,PO-13564,15,5,Travel item 519,Travel,2,340.76,681.52,47.71,0
+INV-100010,11/4/2025,Travel Partners 02 Ltd,US,PO-13564,15,6,Travel item 734,Travel,2,488.28,976.56,68.36,0
+INV-100011,4/5/2025,Marketing Partners 16 Ltd,CA,PO-84876,45,1,Marketing item 408,Marketing,1,901.03,901.03,117.13,0
+INV-100011,4/5/2025,Marketing Partners 16 Ltd,CA,PO-84876,45,2,Marketing item 363,Marketing,1,940.32,940.32,122.24,0
+INV-100011,4/5/2025,Marketing Partners 16 Ltd,CA,PO-84876,45,3,Marketing item 401,Marketing,3,153.18,459.54,59.74,0
+INV-100011,4/5/2025,Marketing Partners 16 Ltd,CA,PO-84876,45,4,Software License item 993,Software License,5,4132.23,20661.15,2685.95,0
+INV-100011,4/5/2025,Marketing Partners 16 Ltd,CA,PO-84876,45,5,Marketing item 477,Marketing,1,308.26,308.26,40.07,0
+INV-100012,5/4/2025,Facilities Partners 33 Ltd,IN,PO-59129,45,1,Facilities item 384,Facilities,3,200.38,601.14,108.21,0
+INV-100012,5/4/2025,Facilities Partners 33 Ltd,IN,PO-59129,45,2,Facilities item 361,Facilities,4,133.07,532.28,95.81,0
+INV-100012,5/4/2025,Facilities Partners 33 Ltd,IN,PO-59129,45,3,Facilities item 528,Facilities,3,238.16,714.48,128.61,0
+INV-100012,5/4/2025,Facilities Partners 33 Ltd,IN,PO-59129,45,4,Facilities item 140,Facilities,4,159.92,639.68,115.14,0
+INV-100012,5/4/2025,Facilities Partners 33 Ltd,IN,PO-59129,45,5,Facilities item 388,Facilities,7,147.07,1029.49,185.31,0
+INV-100012,5/4/2025,Facilities Partners 33 Ltd,IN,PO-59129,45,6,Facilities item 423,Facilities,3,199.13,597.39,107.53,0
+INV-100013,10/14/2025,Marketing Partners 07 Ltd,US,,15,1,Marketing item 265,Marketing,1,253.84,253.84,17.77,0
+INV-100013,10/14/2025,Marketing Partners 07 Ltd,US,,15,2,Marketing item 786,Marketing,1,936.05,936.05,65.52,0
+INV-100013,10/14/2025,Marketing Partners 07 Ltd,US,,15,3,Marketing item 812,Marketing,1,175.62,175.62,12.29,0
+INV-100013,10/14/2025,Marketing Partners 07 Ltd,US,,15,4,Marketing item 123,Marketing,3,903.84,2711.52,189.81,0
+INV-100013,10/14/2025,Marketing Partners 07 Ltd,US,,15,5,Marketing item 696,Marketing,1,1022.81,1022.81,71.6,0
+INV-100013,10/14/2025,Marketing Partners 07 Ltd,US,,15,6,Office Supplies item 896,Office Supplies,17,7.89,134.13,9.39,0
+INV-100013,10/14/2025,Marketing Partners 07 Ltd,US,,15,7,Marketing item 448,Marketing,3,899.43,2698.29,188.88,0
+INV-100013,10/14/2025,Marketing Partners 07 Ltd,US,,15,8,Facilities item 455,Facilities,2,831.79,1663.58,116.45,0
+INV-100014,7/17/2025,Consulting Partners 29 Ltd,CA,PO-95642,60,1,Consulting item 343,Consulting,32,108.97,3487.04,453.32,0
+INV-100014,7/17/2025,Consulting Partners 29 Ltd,CA,PO-95642,60,2,Consulting item 373,Consulting,36,173.96,6262.56,814.13,0
+INV-100014,7/17/2025,Consulting Partners 29 Ltd,CA,PO-95642,60,3,Consulting item 182,Consulting,38,77.03,2927.14,380.53,0
+INV-100014,7/17/2025,Consulting Partners 29 Ltd,CA,PO-95642,60,4,Consulting item 807,Consulting,46,128.25,5899.5,766.94,0
+INV-100015,3/30/2025,Software Partners 10 Ltd,US,PO-94528,45,1,Software License item 731,Software License,2,1644.91,3289.82,230.29,0
+INV-100015,3/30/2025,Software Partners 10 Ltd,US,PO-94528,45,2,Software License item 624,Software License,4,3500.23,14000.92,980.06,0
+INV-100015,3/30/2025,Software Partners 10 Ltd,US,PO-94528,45,3,Software License item 665,Software License,8,4298.22,34385.76,2407,0
+INV-100015,3/30/2025,Software Partners 10 Ltd,US,PO-94528,45,4,Facilities item 741,Facilities,5,85.06,425.3,29.77,0
+INV-100015,3/30/2025,Software Partners 10 Ltd,US,PO-94528,45,5,Software License item 816,Software License,3,613.78,1841.34,128.89,0
+INV-100015,3/30/2025,Software Partners 10 Ltd,US,PO-94528,45,6,Software License item 518,Software License,4,511.9,2047.6,143.33,0
+INV-100015,3/30/2025,Software Partners 10 Ltd,US,PO-94528,45,7,Software License item 539,Software License,6,1065.32,6391.92,447.43,0
+INV-100016,7/6/2025,Marketing Partners 21 Ltd,US,PO-44474,30,1,Marketing item 462,Marketing,2,342.64,685.28,47.97,0
+INV-100016,7/6/2025,Marketing Partners 21 Ltd,US,PO-44474,30,2,Marketing item 137,Marketing,1,788.43,788.43,55.19,0
+INV-100016,7/6/2025,Marketing Partners 21 Ltd,US,PO-44474,30,3,Marketing item 651,Marketing,2,991.26,1982.52,138.78,0
+INV-100016,7/6/2025,Marketing Partners 21 Ltd,US,PO-44474,30,4,Marketing item 613,Marketing,2,368.17,736.34,51.54,0
+INV-100016,7/6/2025,Marketing Partners 21 Ltd,US,PO-44474,30,5,Marketing item 580,Marketing,1,290.1,290.1,20.31,0
+INV-100016,7/6/2025,Marketing Partners 21 Ltd,US,PO-44474,30,6,Marketing item 656,Marketing,2,608.4,1216.8,85.18,0
+INV-100016,7/6/2025,Marketing Partners 21 Ltd,US,PO-44474,30,7,Marketing item 231,Marketing,2,1753.83,3507.66,245.54,0
+INV-100017,8/11/2025,Facilities Partners 05 Ltd,CA,PO-44561,15,1,Facilities item 728,Facilities,2,382.37,764.74,99.42,0
+INV-100017,8/11/2025,Facilities Partners 05 Ltd,CA,PO-44561,15,2,Facilities item 273,Facilities,1,316.56,316.56,41.15,0
+INV-100017,8/11/2025,Facilities Partners 05 Ltd,CA,PO-44561,15,3,Facilities item 629,Facilities,3,192.65,577.95,75.13,0
+INV-100017,8/11/2025,Facilities Partners 05 Ltd,CA,PO-44561,15,4,Facilities item 982,Facilities,3,69.29,207.87,27.02,0
+INV-100017,8/11/2025,Facilities Partners 05 Ltd,CA,PO-44561,15,5,Facilities item 245,Facilities,3,85.01,255.03,33.15,0
+INV-100017,8/11/2025,Facilities Partners 05 Ltd,CA,PO-44561,15,6,Facilities item 303,Facilities,2,159.38,318.76,41.44,0
+INV-100017,8/11/2025,Facilities Partners 05 Ltd,CA,PO-44561,15,7,Facilities item 420,Facilities,1,401.04,401.04,52.14,0
+INV-100017,8/11/2025,Facilities Partners 05 Ltd,CA,PO-44561,15,8,Facilities item 501,Facilities,7,233.17,1632.19,212.18,0
+INV-100018,4/10/2025,Marketing Partners 06 Ltd,GB,PO-71359,15,1,Marketing item 408,Marketing,1,825.4,825.4,165.08,0
+INV-100018,4/10/2025,Marketing Partners 06 Ltd,GB,PO-71359,15,2,Marketing item 974,Marketing,1,710.66,710.66,142.13,0
+INV-100018,4/10/2025,Marketing Partners 06 Ltd,GB,PO-71359,15,3,Marketing item 450,Marketing,1,389.12,389.12,77.82,0
+INV-100018,4/10/2025,Marketing Partners 06 Ltd,GB,PO-71359,15,4,Marketing item 925,Marketing,1,188.82,188.82,37.76,0
+INV-100018,4/10/2025,Marketing Partners 06 Ltd,GB,PO-71359,15,5,Marketing item 926,Marketing,2,1024.19,2048.38,409.68,0
+INV-100019,8/8/2025,Facilities Partners 33 Ltd,IN,PO-16347,60,1,Facilities item 470,Facilities,7,83.65,585.55,105.4,0
+INV-100019,8/8/2025,Facilities Partners 33 Ltd,IN,PO-16347,60,2,Facilities item 502,Facilities,1,314.12,314.12,56.54,0
+INV-100019,8/8/2025,Facilities Partners 33 Ltd,IN,PO-16347,60,3,Facilities item 489,Facilities,4,581.34,2325.36,418.56,0
+INV-100019,8/8/2025,Facilities Partners 33 Ltd,IN,PO-16347,60,4,Facilities item 373,Facilities,3,94.53,283.59,51.05,0
+INV-100019,8/8/2025,Facilities Partners 33 Ltd,IN,PO-16347,60,5,Facilities item 766,Facilities,2,229.8,459.6,82.73,0
+INV-100019,8/8/2025,Facilities Partners 33 Ltd,IN,PO-16347,60,6,Facilities item 463,Facilities,4,238.19,952.76,171.5,0
+INV-100019,8/8/2025,Facilities Partners 33 Ltd,IN,PO-16347,60,7,Facilities item 269,Facilities,2,109.54,219.08,39.43,0
+INV-100020,5/29/2025,Logistics Partners 40 Ltd,US,PO-53086,60,1,Logistics item 356,Logistics,11,80.52,885.72,62,0
+INV-100020,5/29/2025,Logistics Partners 40 Ltd,US,PO-53086,60,2,Logistics item 401,Logistics,4,85.86,343.44,24.04,0
+INV-100020,5/29/2025,Logistics Partners 40 Ltd,US,PO-53086,60,3,Logistics item 627,Logistics,9,214.65,1931.85,135.23,0
+INV-100020,5/29/2025,Logistics Partners 40 Ltd,US,PO-53086,60,4,Logistics item 736,Logistics,11,400.14,4401.54,308.11,0
+INV-100020,5/29/2025,Logistics Partners 40 Ltd,US,PO-53086,60,5,Logistics item 198,Logistics,7,67.12,469.84,32.89,0
+INV-100021,3/9/2025,Marketing Partners 06 Ltd,GB,PO-74445,60,1,Marketing item 685,Marketing,1,1331.85,1331.85,266.37,0
+INV-100022,2/8/2025,Facilities Partners 32 Ltd,US,PO-12222,15,1,Facilities item 210,Facilities,4,337.7,1350.8,94.56,0
+INV-100022,2/8/2025,Facilities Partners 32 Ltd,US,PO-12222,15,2,Facilities item 900,Facilities,5,241.1,1205.5,84.39,0
+INV-100022,2/8/2025,Facilities Partners 32 Ltd,US,PO-12222,15,3,Software License item 978,Software License,4,5711.62,22846.48,1599.25,0
+INV-100022,2/8/2025,Facilities Partners 32 Ltd,US,PO-12222,15,4,Facilities item 205,Facilities,7,97.18,680.26,47.62,0
+INV-100022,2/8/2025,Facilities Partners 32 Ltd,US,PO-12222,15,5,Facilities item 186,Facilities,2,54.94,109.88,7.69,0
+INV-100023,5/24/2025,Logistics Partners 27 Ltd,US,PO-95614,15,1,Logistics item 212,Logistics,12,80.39,964.68,67.53,0
+INV-100023,5/24/2025,Logistics Partners 27 Ltd,US,PO-95614,15,2,Logistics item 539,Logistics,7,191.72,1342.04,93.94,0
+INV-100023,5/24/2025,Logistics Partners 27 Ltd,US,PO-95614,15,3,Logistics item 976,Logistics,9,114.87,1033.83,72.37,0
+INV-100023,5/24/2025,Logistics Partners 27 Ltd,US,PO-95614,15,4,Logistics item 996,Logistics,9,88.31,794.79,55.64,0
+INV-100023,5/24/2025,Logistics Partners 27 Ltd,US,PO-95614,15,5,Logistics item 365,Logistics,10,175.56,1755.6,122.89,0
+INV-100023,5/24/2025,Logistics Partners 27 Ltd,US,PO-95614,15,6,Travel item 360,Travel,2,536.49,1072.98,75.11,0
+INV-100023,5/24/2025,Logistics Partners 27 Ltd,US,PO-95614,15,7,Logistics item 947,Logistics,10,50.33,503.3,35.23,0
+INV-100023,5/24/2025,Logistics Partners 27 Ltd,US,PO-95614,15,8,Logistics item 414,Logistics,11,85.91,945.01,66.15,0
+INV-100024,11/14/2025,Travel Partners 03 Ltd,IN,PO-98268,45,1,Travel item 825,Travel,3,191.18,573.54,103.24,0
+INV-100024,11/14/2025,Travel Partners 03 Ltd,IN,PO-98268,45,2,Travel item 409,Travel,2,610.22,1220.44,219.68,0
+INV-100024,11/14/2025,Travel Partners 03 Ltd,IN,PO-98268,45,3,Travel item 215,Travel,1,623.3,623.3,112.19,0
+INV-100024,11/14/2025,Travel Partners 03 Ltd,IN,PO-98268,45,4,Travel item 324,Travel,1,347.12,347.12,62.48,0
+INV-100025,8/17/2025,IT Partners 17 Ltd,IN,PO-43092,30,1,IT Hardware item 657,IT Hardware,3,2737.01,8211.03,1477.99,0
+INV-100025,8/17/2025,IT Partners 17 Ltd,IN,PO-43092,30,2,IT Hardware item 904,IT Hardware,3,694.24,2082.72,374.89,0
+INV-100026,1/10/2025,Marketing Partners 12 Ltd,DE,PO-37078,45,1,Marketing item 113,Marketing,1,211.54,211.54,40.19,0
+INV-100026,1/10/2025,Marketing Partners 12 Ltd,DE,PO-37078,45,2,Marketing item 609,Marketing,1,129.88,129.88,24.68,0
+INV-100026,1/10/2025,Marketing Partners 12 Ltd,DE,PO-37078,45,3,Marketing item 197,Marketing,1,1120.04,1120.04,212.81,0
+INV-100026,1/10/2025,Marketing Partners 12 Ltd,DE,PO-37078,45,4,Marketing item 830,Marketing,2,634.06,1268.12,240.94,0
+INV-100026,1/10/2025,Marketing Partners 12 Ltd,DE,PO-37078,45,5,Marketing item 559,Marketing,2,1060.69,2121.38,403.06,0
+INV-100026,1/10/2025,Marketing Partners 12 Ltd,DE,PO-37078,45,6,Facilities item 747,Facilities,5,198.82,994.1,188.88,0
+INV-100027,6/4/2025,Software Partners 26 Ltd,US,PO-51839,60,1,Software License item 926,Software License,5,465.36,2326.8,162.88,0
+INV-100027,6/4/2025,Software Partners 26 Ltd,US,PO-51839,60,2,Software License item 576,Software License,2,150.74,301.48,21.1,0
+INV-100028,10/19/2025,Consulting Partners 15 Ltd,IN,PO-68004,60,1,Consulting item 492,Consulting,56,101.36,5676.16,1021.71,0
+INV-100028,10/19/2025,Consulting Partners 15 Ltd,IN,PO-68004,60,2,Consulting item 881,Consulting,46,135.53,6234.38,1122.19,0
+INV-100028,10/19/2025,Consulting Partners 15 Ltd,IN,PO-68004,60,3,Logistics item 174,Logistics,12,24.94,299.28,53.87,0
+INV-100028,10/19/2025,Consulting Partners 15 Ltd,IN,PO-68004,60,4,Consulting item 755,Consulting,36,162.11,5835.96,1050.47,0
+INV-100028,10/19/2025,Consulting Partners 15 Ltd,IN,PO-68004,60,5,Travel item 362,Travel,4,219.61,878.44,158.12,0
+INV-100029,6/29/2025,Marketing Partners 35 Ltd,DE,PO-18079,60,1,Marketing item 364,Marketing,1,428.13,428.13,81.34,0
+INV-100029,6/29/2025,Marketing Partners 35 Ltd,DE,PO-18079,60,2,Marketing item 338,Marketing,2,254.24,508.48,96.61,0
+INV-100029,6/29/2025,Marketing Partners 35 Ltd,DE,PO-18079,60,3,Marketing item 912,Marketing,2,891.35,1782.7,338.71,0
+INV-100029,6/29/2025,Marketing Partners 35 Ltd,DE,PO-18079,60,4,Marketing item 783,Marketing,1,1220.84,1220.84,231.96,0
+INV-100029,6/29/2025,Marketing Partners 35 Ltd,DE,PO-18079,60,5,Marketing item 270,Marketing,1,683.52,683.52,129.87,0
+INV-100029,6/29/2025,Marketing Partners 35 Ltd,DE,PO-18079,60,6,Marketing item 495,Marketing,2,374.55,749.1,142.33,0
+INV-100029,6/29/2025,Marketing Partners 35 Ltd,DE,PO-18079,60,7,Marketing item 718,Marketing,2,133.38,266.76,50.68,0
+INV-100029,6/29/2025,Marketing Partners 35 Ltd,DE,PO-18079,60,8,Marketing item 832,Marketing,1,2759.78,2759.78,524.36,0
+INV-100030,10/2/2025,Marketing Partners 12 Ltd,DE,PO-36756,15,1,Marketing item 647,Marketing,1,883.38,883.38,167.84,0
+INV-100030,10/2/2025,Marketing Partners 12 Ltd,DE,PO-36756,15,2,Marketing item 888,Marketing,1,311.76,311.76,59.23,0
+INV-100030,10/2/2025,Marketing Partners 12 Ltd,DE,PO-36756,15,3,Travel item 531,Travel,4,198.22,792.88,150.65,0
+INV-100030,10/2/2025,Marketing Partners 12 Ltd,DE,PO-36756,15,4,Marketing item 971,Marketing,1,179.01,179.01,34.01,0
+INV-100030,10/2/2025,Marketing Partners 12 Ltd,DE,PO-36756,15,5,Facilities item 167,Facilities,4,188.49,753.96,143.25,0
+INV-100030,10/2/2025,Marketing Partners 12 Ltd,DE,PO-36756,15,6,Marketing item 285,Marketing,1,115.53,115.53,21.95,0
+INV-100030,10/2/2025,Marketing Partners 12 Ltd,DE,PO-36756,15,7,Consulting item 903,Consulting,35,107.42,3759.7,714.34,0
+INV-100030,10/2/2025,Marketing Partners 12 Ltd,DE,PO-36756,15,8,Marketing item 457,Marketing,1,148.09,148.09,28.14,0
+INV-100031,7/27/2025,Consulting Partners 29 Ltd,CA,PO-65733,60,1,Consulting item 656,Consulting,30,237.34,7120.2,925.63,0
+INV-100031,7/27/2025,Consulting Partners 29 Ltd,CA,PO-65733,60,2,Consulting item 223,Consulting,41,206.44,8464.04,1100.33,0
+INV-100031,7/27/2025,Consulting Partners 29 Ltd,CA,PO-65733,60,3,Marketing item 355,Marketing,1,165.14,165.14,21.47,0
+INV-100031,7/27/2025,Consulting Partners 29 Ltd,CA,PO-65733,60,4,Consulting item 783,Consulting,33,211.74,6987.42,908.36,0
+INV-100031,7/27/2025,Consulting Partners 29 Ltd,CA,PO-65733,60,5,Consulting item 900,Consulting,45,174.33,7844.85,1019.83,0
+INV-100031,7/27/2025,Consulting Partners 29 Ltd,CA,PO-65733,60,6,Consulting item 873,Consulting,40,299.07,11962.8,1555.16,0
+INV-100031,7/27/2025,Consulting Partners 29 Ltd,CA,PO-65733,60,7,Consulting item 691,Consulting,35,91.94,3217.9,418.33,0
+INV-100031,7/27/2025,Consulting Partners 29 Ltd,CA,PO-65733,60,8,Consulting item 452,Consulting,33,192.76,6361.08,826.94,0
+INV-100032,3/21/2025,Software Partners 22 Ltd,DE,PO-88034,30,1,Software License item 471,Software License,3,1524.03,4572.09,868.7,0
+INV-100032,3/21/2025,Software Partners 22 Ltd,DE,PO-88034,30,2,Software License item 513,Software License,7,428.12,2996.84,569.4,0
+INV-100032,3/21/2025,Software Partners 22 Ltd,DE,PO-88034,30,3,Software License item 896,Software License,5,408.56,2042.8,388.13,0
+INV-100032,3/21/2025,Software Partners 22 Ltd,DE,PO-88034,30,4,Facilities item 327,Facilities,6,329.63,1977.78,375.78,0
+INV-100032,3/21/2025,Software Partners 22 Ltd,DE,PO-88034,30,5,Software License item 815,Software License,5,8600.25,43001.25,8170.24,0
+INV-100032,3/21/2025,Software Partners 22 Ltd,DE,PO-88034,30,6,Software License item 817,Software License,5,1167.85,5839.25,1109.46,0
+INV-100032,3/21/2025,Software Partners 22 Ltd,DE,PO-88034,30,7,Software License item 618,Software License,5,1024.38,5121.9,973.16,0
+INV-100032,3/21/2025,Software Partners 22 Ltd,DE,PO-88034,30,8,Software License item 502,Software License,5,3541.18,17705.9,3364.12,0
+INV-100033,5/6/2025,Marketing Partners 16 Ltd,CA,PO-68270,45,1,Marketing item 397,Marketing,1,1302.3,1302.3,169.3,0
+INV-100033,5/6/2025,Marketing Partners 16 Ltd,CA,PO-68270,45,2,Marketing item 410,Marketing,1,410.55,410.55,53.37,0
+INV-100033,5/6/2025,Marketing Partners 16 Ltd,CA,PO-68270,45,3,Marketing item 934,Marketing,1,363.27,363.27,47.23,0
+INV-100033,5/6/2025,Marketing Partners 16 Ltd,CA,PO-68270,45,4,Travel item 382,Travel,1,141.51,141.51,18.4,0
+INV-100034,3/27/2025,Travel Partners 25 Ltd,CA,PO-32090,30,1,Travel item 418,Travel,1,507.89,507.89,66.03,0
+INV-100034,3/27/2025,Travel Partners 25 Ltd,CA,PO-32090,30,2,Travel item 364,Travel,1,157.47,157.47,20.47,0
+INV-100034,3/27/2025,Travel Partners 25 Ltd,CA,PO-32090,30,3,Travel item 621,Travel,2,416.59,833.18,108.31,0
+INV-100034,3/27/2025,Travel Partners 25 Ltd,CA,PO-32090,30,4,Travel item 689,Travel,6,150.71,904.26,117.55,0
+INV-100034,3/27/2025,Travel Partners 25 Ltd,CA,PO-32090,30,5,Travel item 433,Travel,1,219.7,219.7,28.56,0
+INV-100034,3/27/2025,Travel Partners 25 Ltd,CA,PO-32090,30,6,Travel item 334,Travel,2,921.04,1842.08,239.47,0
+INV-100034,3/27/2025,Travel Partners 25 Ltd,CA,PO-32090,30,7,Travel item 693,Travel,1,145.04,145.04,18.86,0
+INV-100034,3/27/2025,Travel Partners 25 Ltd,CA,PO-32090,30,8,Travel item 219,Travel,1,224.54,224.54,29.19,0
+INV-100035,2/26/2025,Office Partners 19 Ltd,DE,PO-17884,60,1,Office Supplies item 514,Office Supplies,23,16.95,389.85,74.07,0
+INV-100035,2/26/2025,Office Partners 19 Ltd,DE,PO-17884,60,2,Office Supplies item 726,Office Supplies,22,42.12,926.64,176.06,0
+INV-100035,2/26/2025,Office Partners 19 Ltd,DE,PO-17884,60,3,Office Supplies item 814,Office Supplies,15,29.25,438.75,83.36,0
+INV-100035,2/26/2025,Office Partners 19 Ltd,DE,PO-17884,60,4,Office Supplies item 431,Office Supplies,22,59.79,1315.38,249.92,0
+INV-100035,2/26/2025,Office Partners 19 Ltd,DE,PO-17884,60,5,Consulting item 295,Consulting,30,147.16,4414.8,838.81,0
+INV-100035,2/26/2025,Office Partners 19 Ltd,DE,PO-17884,60,6,Marketing item 177,Marketing,2,715.91,1431.82,272.05,0
+INV-100035,2/26/2025,Office Partners 19 Ltd,DE,PO-17884,60,7,Office Supplies item 488,Office Supplies,20,43.75,875,166.25,0
+INV-100036,4/10/2025,Logistics Partners 13 Ltd,CA,PO-45575,15,1,Consulting item 224,Consulting,48,285.15,13687.2,1779.34,0
+INV-100036,4/10/2025,Logistics Partners 13 Ltd,CA,PO-45575,15,2,Logistics item 551,Logistics,5,45.16,225.8,29.35,0
+INV-100036,4/10/2025,Logistics Partners 13 Ltd,CA,PO-45575,15,3,Logistics item 413,Logistics,12,58.57,702.84,91.37,0
+INV-100036,4/10/2025,Logistics Partners 13 Ltd,CA,PO-45575,15,4,Logistics item 855,Logistics,8,107.19,857.52,111.48,0
+INV-100036,4/10/2025,Logistics Partners 13 Ltd,CA,PO-45575,15,5,Logistics item 191,Logistics,10,38.34,383.4,49.84,0
+INV-100036,4/10/2025,Logistics Partners 13 Ltd,CA,PO-45575,15,6,Logistics item 476,Logistics,4,140.88,563.52,73.26,0
+INV-100036,4/10/2025,Logistics Partners 13 Ltd,CA,PO-45575,15,7,Logistics item 310,Logistics,12,60.72,728.64,94.72,0
+INV-100036,4/10/2025,Logistics Partners 13 Ltd,CA,PO-45575,15,8,Logistics item 102,Logistics,8,36.97,295.76,38.45,0
+INV-100037,4/25/2025,Global Solutions Group 7,CY,PO-89843,30,1,Office Supplies item 714,Office Supplies,17,14.75,250.75,0,0
+INV-100037,4/25/2025,Global Solutions Group 7,CY,PO-89843,30,2,Software License item 634,Software License,5,434.55,2172.75,0,0
+INV-100037,4/25/2025,Global Solutions Group 7,CY,PO-89843,30,3,Consulting item 587,Consulting,28,819.05,22933.4,0,1
+INV-100037,4/25/2025,Global Solutions Group 7,CY,PO-89843,30,4,Consulting item 694,Consulting,43,722.45,31065.35,0,1
+INV-100038,11/15/2025,Marketing Partners 35 Ltd,DE,PO-51984,45,1,Marketing item 580,Marketing,1,5793,5793,1100.67,0
+INV-100038,11/15/2025,Marketing Partners 35 Ltd,DE,PO-51984,45,2,Marketing item 403,Marketing,1,2587.26,2587.26,491.58,0
+INV-100038,11/15/2025,Marketing Partners 35 Ltd,DE,PO-51984,45,3,Marketing item 425,Marketing,1,928.83,928.83,176.48,0
+INV-100038,11/15/2025,Marketing Partners 35 Ltd,DE,PO-51984,45,4,Marketing item 660,Marketing,1,401.32,401.32,76.25,0
+INV-100038,11/15/2025,Marketing Partners 35 Ltd,DE,PO-51984,45,5,Marketing item 587,Marketing,1,3365.8,3365.8,639.5,0
+INV-100039,4/9/2025,Facilities Partners 32 Ltd,US,,30,1,Facilities item 857,Facilities,4,225.86,903.44,63.24,0
+INV-100039,4/9/2025,Facilities Partners 32 Ltd,US,,30,2,Facilities item 462,Facilities,8,2125.46,17003.68,1190.26,1
+INV-100040,5/29/2025,Global Solutions Group 3,PA,,0,1,IT Hardware item 440,IT Hardware,1,7500,7500,0,1
+INV-100040,5/29/2025,Global Solutions Group 3,PA,,0,2,IT Hardware item 337,IT Hardware,3,294.7,884.1,0,0
+INV-100040,5/29/2025,Global Solutions Group 3,PA,,0,3,IT Hardware item 398,IT Hardware,3,199.44,598.32,0,0
+INV-100041,8/24/2025,Office Partners 09 Ltd,DE,PO-77691,60,1,Office Supplies item 829,Office Supplies,15,31.55,473.25,89.92,0
+INV-100041,8/24/2025,Office Partners 09 Ltd,DE,PO-77691,60,2,Office Supplies item 759,Office Supplies,14,18.14,253.96,48.25,0
+INV-100041,8/24/2025,Office Partners 09 Ltd,DE,PO-77691,60,3,Office Supplies item 117,Office Supplies,24,7.28,174.72,33.2,0
+INV-100041,8/24/2025,Office Partners 09 Ltd,DE,PO-77691,60,4,Office Supplies item 992,Office Supplies,8,9.97,79.76,15.15,0
+INV-100042,4/27/2025,Software Partners 11 Ltd,US,PO-98491,30,1,Software License item 187,Software License,5,703.31,3516.55,246.16,0
+INV-100042,4/27/2025,Software Partners 11 Ltd,US,PO-98491,30,2,Software License item 950,Software License,5,1149.83,5749.15,402.44,0
+INV-100043,5/25/2025,Consulting Partners 28 Ltd,US,PO-13476,30,1,Consulting item 281,Consulting,36,211.24,7604.64,532.32,0
+INV-100043,5/25/2025,Consulting Partners 28 Ltd,US,PO-13476,30,2,Consulting item 721,Consulting,33,121.1,3996.3,279.74,0
+INV-100043,5/25/2025,Consulting Partners 28 Ltd,US,PO-13476,30,3,Consulting item 435,Consulting,46,120.06,5522.76,386.59,0
+INV-100043,5/25/2025,Consulting Partners 28 Ltd,US,PO-13476,30,4,Consulting item 939,Consulting,35,160.1,5603.5,392.25,0
+INV-100043,5/25/2025,Consulting Partners 28 Ltd,US,PO-13476,30,5,Consulting item 731,Consulting,47,189.09,8887.23,622.11,0
+INV-100044,4/6/2025,Facilities Partners 33 Ltd,IN,PO-99349,45,1,Facilities item 142,Facilities,3,204.67,614.01,110.52,0
+INV-100044,4/6/2025,Facilities Partners 33 Ltd,IN,PO-99349,45,2,Facilities item 404,Facilities,4,270.94,1083.76,195.08,0
+INV-100044,4/6/2025,Facilities Partners 33 Ltd,IN,PO-99349,45,3,Facilities item 626,Facilities,5,441.77,2208.85,397.59,0
+INV-100044,4/6/2025,Facilities Partners 33 Ltd,IN,PO-99349,45,4,Facilities item 580,Facilities,3,170.61,511.83,92.13,0
+INV-100044,4/6/2025,Facilities Partners 33 Ltd,IN,PO-99349,45,5,Facilities item 284,Facilities,6,108.92,653.52,117.63,0
+INV-100044,4/6/2025,Facilities Partners 33 Ltd,IN,PO-99349,45,6,Facilities item 736,Facilities,2,335.25,670.5,120.69,0
+INV-100044,4/6/2025,Facilities Partners 33 Ltd,IN,PO-99349,45,7,Facilities item 284,Facilities,4,504.13,2016.52,362.97,0
+INV-100045,2/3/2025,Facilities Partners 30 Ltd,GB,PO-45463,45,1,Logistics item 780,Logistics,7,143.53,1004.71,200.94,0
+INV-100045,2/3/2025,Facilities Partners 30 Ltd,GB,PO-45463,45,2,Facilities item 506,Facilities,1,52.22,52.22,10.44,0
+INV-100045,2/3/2025,Facilities Partners 30 Ltd,GB,PO-45463,45,3,Facilities item 982,Facilities,1,143.44,143.44,28.69,0
+INV-100045,2/3/2025,Facilities Partners 30 Ltd,GB,PO-45463,45,4,Facilities item 548,Facilities,8,153.9,1231.2,246.24,0
+INV-100045,2/3/2025,Facilities Partners 30 Ltd,GB,PO-45463,45,5,Travel item 947,Travel,1,178.84,178.84,35.77,0
+INV-100046,8/8/2025,Travel Partners 03 Ltd,IN,PO-30879,45,1,Software License item 398,Software License,2,2264.73,4529.46,815.3,0
+INV-100046,8/8/2025,Travel Partners 03 Ltd,IN,PO-30879,45,2,Travel item 989,Travel,1,220.71,220.71,39.73,0
+INV-100046,8/8/2025,Travel Partners 03 Ltd,IN,PO-30879,45,3,Travel item 902,Travel,1,533.11,533.11,95.96,0
+INV-100046,8/8/2025,Travel Partners 03 Ltd,IN,PO-30879,45,4,Travel item 934,Travel,3,412.65,1237.95,222.83,0
+INV-100046,8/8/2025,Travel Partners 03 Ltd,IN,PO-30879,45,5,Travel item 146,Travel,1,170.46,170.46,30.68,0
+INV-100046,8/8/2025,Travel Partners 03 Ltd,IN,PO-30879,45,6,Logistics item 133,Logistics,12,179.52,2154.24,387.76,0
+INV-100046,8/8/2025,Travel Partners 03 Ltd,IN,PO-30879,45,7,Travel item 352,Travel,3,434.21,1302.63,234.47,0
+INV-100046,8/8/2025,Travel Partners 03 Ltd,IN,PO-30879,45,8,Travel item 864,Travel,6,90.4,542.4,97.63,0
+INV-100047,4/30/2025,Marketing Partners 21 Ltd,US,PO-68388,45,1,Marketing item 595,Marketing,1,626.59,626.59,43.86,0
+INV-100048,7/18/2025,Marketing Partners 12 Ltd,DE,PO-80763,30,1,Marketing item 289,Marketing,1,367.41,367.41,69.81,0
+INV-100048,7/18/2025,Marketing Partners 12 Ltd,DE,PO-80763,30,2,Marketing item 823,Marketing,1,3031.38,3031.38,575.96,0
+INV-100048,7/18/2025,Marketing Partners 12 Ltd,DE,PO-80763,30,3,Marketing item 152,Marketing,1,540.98,540.98,102.79,0
+INV-100048,7/18/2025,Marketing Partners 12 Ltd,DE,PO-80763,30,4,Marketing item 578,Marketing,1,1197.15,1197.15,227.46,0
+INV-100048,7/18/2025,Marketing Partners 12 Ltd,DE,PO-80763,30,5,Software License item 968,Software License,8,567.72,4541.76,862.93,0
+INV-100048,7/18/2025,Marketing Partners 12 Ltd,DE,PO-80763,30,6,Marketing item 502,Marketing,1,249.03,249.03,47.32,0
+INV-100048,7/18/2025,Marketing Partners 12 Ltd,DE,PO-80763,30,7,Marketing item 538,Marketing,1,258.14,258.14,49.05,0
+INV-100048,7/18/2025,Marketing Partners 12 Ltd,DE,PO-80763,30,8,Marketing item 105,Marketing,1,1519.47,1519.47,288.7,0
+INV-100049,5/21/2025,Travel Partners 25 Ltd,CA,PO-61138,45,1,Travel item 423,Travel,3,676.81,2030.43,263.96,0
+INV-100049,5/21/2025,Travel Partners 25 Ltd,CA,PO-61138,45,2,Travel item 341,Travel,1,378.25,378.25,49.17,0
+INV-100049,5/21/2025,Travel Partners 25 Ltd,CA,PO-61138,45,3,Travel item 964,Travel,4,129.23,516.92,67.2,0
+INV-100049,5/21/2025,Travel Partners 25 Ltd,CA,PO-61138,45,4,Travel item 288,Travel,4,153.5,614,79.82,0
+INV-100049,5/21/2025,Travel Partners 25 Ltd,CA,PO-61138,45,5,Facilities item 534,Facilities,4,391.52,1566.08,203.59,0
+INV-100049,5/21/2025,Travel Partners 25 Ltd,CA,PO-61138,45,6,Travel item 775,Travel,1,81.84,81.84,10.64,0
+INV-100049,5/21/2025,Travel Partners 25 Ltd,CA,PO-61138,45,7,Travel item 209,Travel,3,147.95,443.85,57.7,0
+INV-100050,2/18/2025,Logistics Partners 13 Ltd,CA,PO-37998,60,1,Logistics item 602,Logistics,11,175.63,1931.93,251.15,0
+INV-100050,2/18/2025,Logistics Partners 13 Ltd,CA,PO-37998,60,2,Marketing item 714,Marketing,1,325.09,325.09,42.26,0
+INV-100050,2/18/2025,Logistics Partners 13 Ltd,CA,PO-37998,60,3,Logistics item 249,Logistics,11,62.4,686.4,89.23,0
+INV-100050,2/18/2025,Logistics Partners 13 Ltd,CA,PO-37998,60,4,Logistics item 392,Logistics,12,87.17,1046.04,135.99,0
+INV-100050,2/18/2025,Logistics Partners 13 Ltd,CA,PO-37998,60,5,Logistics item 333,Logistics,14,108.16,1514.24,196.85,0
+INV-100050,2/18/2025,Logistics Partners 13 Ltd,CA,PO-37998,60,6,Logistics item 352,Logistics,6,53.03,318.18,41.36,0
+INV-100051,9/15/2025,Software Partners 10 Ltd,US,PO-80943,30,1,Software License item 424,Software License,11,680.67,7487.37,524.12,0
+INV-100051,9/15/2025,Software Partners 10 Ltd,US,PO-80943,30,2,Software License item 380,Software License,4,798.59,3194.36,223.61,0
+INV-100051,9/15/2025,Software Partners 10 Ltd,US,PO-80943,30,3,Software License item 774,Software License,5,259.03,1295.15,90.66,0
+INV-100051,9/15/2025,Software Partners 10 Ltd,US,PO-80943,30,4,Software License item 158,Software License,7,2793.59,19555.13,1368.86,0
+INV-100052,9/16/2025,Consulting Partners 15 Ltd,IN,PO-67100,45,1,Office Supplies item 483,Office Supplies,28,20.62,577.36,103.92,0
+INV-100052,9/16/2025,Consulting Partners 15 Ltd,IN,PO-67100,45,2,Consulting item 592,Consulting,43,148.65,6391.95,1150.55,0
+INV-100052,9/16/2025,Consulting Partners 15 Ltd,IN,PO-67100,45,3,Consulting item 678,Consulting,29,256.96,7451.84,1341.33,0
+INV-100052,9/16/2025,Consulting Partners 15 Ltd,IN,PO-67100,45,4,Consulting item 531,Consulting,31,157.65,4887.15,879.69,0
+INV-100053,4/14/2025,IT Partners 17 Ltd,IN,PO-55880,30,1,IT Hardware item 287,IT Hardware,1,844.94,844.94,152.09,0
+INV-100053,4/14/2025,IT Partners 17 Ltd,IN,PO-55880,30,2,IT Hardware item 210,IT Hardware,2,1154.45,2308.9,415.6,0
+INV-100053,4/14/2025,IT Partners 17 Ltd,IN,PO-55880,30,3,IT Hardware item 264,IT Hardware,1,214.36,214.36,38.58,0
+INV-100053,4/14/2025,IT Partners 17 Ltd,IN,PO-55880,30,4,IT Hardware item 214,IT Hardware,1,510.82,510.82,91.95,0
+INV-100053,4/14/2025,IT Partners 17 Ltd,IN,PO-55880,30,5,IT Hardware item 162,IT Hardware,3,1437.61,4312.83,776.31,0
+INV-100053,4/14/2025,IT Partners 17 Ltd,IN,PO-55880,30,6,IT Hardware item 261,IT Hardware,1,818.63,818.63,147.35,0
+INV-100054,9/13/2025,Facilities Partners 31 Ltd,CA,PO-11758,45,1,Facilities item 706,Facilities,2,109.5,219,28.47,0
+INV-100054,9/13/2025,Facilities Partners 31 Ltd,CA,PO-11758,45,2,Facilities item 202,Facilities,4,272.85,1091.4,141.88,0
+INV-100054,9/13/2025,Facilities Partners 31 Ltd,CA,PO-11758,45,3,Facilities item 195,Facilities,3,143.57,430.71,55.99,0
+INV-100054,9/13/2025,Facilities Partners 31 Ltd,CA,PO-11758,45,4,Facilities item 752,Facilities,3,354.31,1062.93,138.18,0
+INV-100054,9/13/2025,Facilities Partners 31 Ltd,CA,PO-11758,45,5,Facilities item 225,Facilities,4,204.69,818.76,106.44,0
+INV-100054,9/13/2025,Facilities Partners 31 Ltd,CA,PO-11758,45,6,Facilities item 213,Facilities,5,145.91,729.55,94.84,0
+INV-100055,10/8/2025,Software Partners 22 Ltd,DE,PO-76833,15,1,Software License item 619,Software License,6,671.01,4026.06,764.95,0
+INV-100055,10/8/2025,Software Partners 22 Ltd,DE,PO-76833,15,2,Software License item 343,Software License,7,569,3983,756.77,0
+INV-100055,10/8/2025,Software Partners 22 Ltd,DE,PO-76833,15,3,Software License item 668,Software License,5,684.68,3423.4,650.45,0
+INV-100055,10/8/2025,Software Partners 22 Ltd,DE,PO-76833,15,4,Software License item 437,Software License,10,955.32,9553.2,1815.11,0
+INV-100056,8/30/2025,Logistics Partners 27 Ltd,US,PO-55069,15,1,Software License item 819,Software License,5,1083.19,5415.95,379.12,0
+INV-100056,8/30/2025,Logistics Partners 27 Ltd,US,PO-55069,15,2,Logistics item 776,Logistics,9,37.6,338.4,23.69,0
+INV-100056,8/30/2025,Logistics Partners 27 Ltd,US,PO-55069,15,3,Logistics item 849,Logistics,9,94.14,847.26,59.31,0
+INV-100056,8/30/2025,Logistics Partners 27 Ltd,US,PO-55069,15,4,Software License item 350,Software License,7,426.15,2983.05,208.81,0
+INV-100056,8/30/2025,Logistics Partners 27 Ltd,US,PO-55069,15,5,Marketing item 332,Marketing,1,1083.53,1083.53,75.85,0
+INV-100057,10/25/2025,IT Partners 08 Ltd,US,PO-75543,15,1,IT Hardware item 904,IT Hardware,1,1631.86,1631.86,114.23,0
+INV-100057,10/25/2025,IT Partners 08 Ltd,US,PO-75543,15,2,IT Hardware item 533,IT Hardware,4,509.11,2036.44,142.55,0
+INV-100057,10/25/2025,IT Partners 08 Ltd,US,PO-75543,15,3,IT Hardware item 455,IT Hardware,4,404.8,1619.2,113.34,0
+INV-100057,10/25/2025,IT Partners 08 Ltd,US,PO-75543,15,4,Office Supplies item 909,Office Supplies,20,11.75,235,16.45,0
+INV-100057,10/25/2025,IT Partners 08 Ltd,US,PO-75543,15,5,IT Hardware item 588,IT Hardware,2,213.27,426.54,29.86,0
+INV-100058,11/15/2025,Global Solutions Group 8,PA,,30,1,Travel item 878,Travel,3,181.78,545.34,0,0
+INV-100058,11/15/2025,Global Solutions Group 8,PA,,30,2,Consulting item 520,Consulting,248,321.26,79672.48,0,1
+INV-100058,11/15/2025,Global Solutions Group 8,PA,,30,3,IT Hardware item 199,IT Hardware,1,738.52,738.52,0,0
+INV-100058,11/15/2025,Global Solutions Group 8,PA,,30,4,IT Hardware item 931,IT Hardware,1,8791.29,8791.29,0,1
+INV-100058,11/15/2025,Global Solutions Group 8,PA,,30,5,IT Hardware item 717,IT Hardware,1,248.2,248.2,0,0
+INV-100058,11/15/2025,Global Solutions Group 8,PA,,30,6,IT Hardware item 580,IT Hardware,1,440.96,440.96,0,0
+INV-100059,11/10/2025,Facilities Partners 31 Ltd,CA,,15,1,Facilities item 579,Facilities,3,916.44,2749.32,357.41,0
+INV-100059,11/10/2025,Facilities Partners 31 Ltd,CA,,15,2,Facilities item 973,Facilities,6,308.75,1852.5,240.83,0
+INV-100059,11/10/2025,Facilities Partners 31 Ltd,CA,,15,3,Facilities item 947,Facilities,2,726.29,1452.58,188.84,0
+INV-100060,7/29/2025,Software Partners 23 Ltd,US,PO-14124,60,1,Software License item 193,Software License,8,2869.48,22955.84,1606.91,0
+INV-100060,7/29/2025,Software Partners 23 Ltd,US,PO-14124,60,2,Software License item 676,Software License,1,383.43,383.43,26.84,0
+INV-100060,7/29/2025,Software Partners 23 Ltd,US,PO-14124,60,3,Software License item 926,Software License,8,706.1,5648.8,395.42,0
+INV-100061,8/4/2025,Software Partners 23 Ltd,US,PO-23621,45,1,Software License item 159,Software License,9,353.16,3178.44,222.49,0
+INV-100061,8/4/2025,Software Partners 23 Ltd,US,PO-23621,45,2,Software License item 502,Software License,3,1032.86,3098.58,216.9,0
+INV-100061,8/4/2025,Software Partners 23 Ltd,US,PO-23621,45,3,Software License item 263,Software License,5,196.96,984.8,68.94,0
+INV-100061,8/4/2025,Software Partners 23 Ltd,US,PO-23621,45,4,Facilities item 811,Facilities,4,128.16,512.64,35.88,0
+INV-100061,8/4/2025,Software Partners 23 Ltd,US,PO-23621,45,5,Software License item 962,Software License,12,1300.19,15602.28,1092.16,0
+INV-100061,8/4/2025,Software Partners 23 Ltd,US,PO-23621,45,6,Software License item 688,Software License,2,289.62,579.24,40.55,0
+INV-100061,8/4/2025,Software Partners 23 Ltd,US,PO-23621,45,7,Software License item 925,Software License,6,351.66,2109.96,147.7,0
+INV-100062,5/31/2025,Software Partners 24 Ltd,US,PO-22589,30,1,Software License item 666,Software License,7,1947.39,13631.73,954.22,0
+INV-100062,5/31/2025,Software Partners 24 Ltd,US,PO-22589,30,2,Software License item 886,Software License,4,2533.85,10135.4,709.48,0
+INV-100062,5/31/2025,Software Partners 24 Ltd,US,PO-22589,30,3,Software License item 986,Software License,4,1360.98,5443.92,381.07,0
+INV-100062,5/31/2025,Software Partners 24 Ltd,US,PO-22589,30,4,Software License item 467,Software License,6,722.58,4335.48,303.48,0
+INV-100062,5/31/2025,Software Partners 24 Ltd,US,PO-22589,30,5,Software License item 620,Software License,11,421.68,4638.48,324.69,0
+INV-100062,5/31/2025,Software Partners 24 Ltd,US,PO-22589,30,6,Software License item 574,Software License,4,1026.7,4106.8,287.48,0
+INV-100062,5/31/2025,Software Partners 24 Ltd,US,PO-22589,30,7,Marketing item 530,Marketing,1,522.19,522.19,36.55,0
+INV-100063,4/22/2025,Logistics Partners 13 Ltd,CA,PO-56213,30,1,Logistics item 645,Logistics,12,56.46,677.52,88.08,0
+INV-100063,4/22/2025,Logistics Partners 13 Ltd,CA,PO-56213,30,2,Logistics item 858,Logistics,12,64.33,771.96,100.35,0
+INV-100063,4/22/2025,Logistics Partners 13 Ltd,CA,PO-56213,30,3,Logistics item 476,Logistics,7,165.91,1161.37,150.98,0
+INV-100063,4/22/2025,Logistics Partners 13 Ltd,CA,PO-56213,30,4,Logistics item 408,Logistics,9,105.12,946.08,122.99,0
+INV-100063,4/22/2025,Logistics Partners 13 Ltd,CA,PO-56213,30,5,Logistics item 670,Logistics,12,25.48,305.76,39.75,0
+INV-100063,4/22/2025,Logistics Partners 13 Ltd,CA,PO-56213,30,6,Logistics item 254,Logistics,7,90.26,631.82,82.14,0
+INV-100064,8/6/2025,Software Partners 39 Ltd,GB,PO-56606,45,1,Software License item 318,Software License,6,505.05,3030.3,606.06,0
+INV-100064,8/6/2025,Software Partners 39 Ltd,GB,PO-56606,45,2,Software License item 667,Software License,1,848.3,848.3,169.66,0
+INV-100064,8/6/2025,Software Partners 39 Ltd,GB,PO-56606,45,3,Software License item 753,Software License,7,575.74,4030.18,806.04,0
+INV-100064,8/6/2025,Software Partners 39 Ltd,GB,PO-56606,45,4,Software License item 319,Software License,2,2203.75,4407.5,881.5,0
+INV-100064,8/6/2025,Software Partners 39 Ltd,GB,PO-56606,45,5,Software License item 815,Software License,2,2022.95,4045.9,809.18,0
+INV-100065,10/26/2025,Marketing Partners 21 Ltd,US,PO-87743,60,1,Software License item 504,Software License,5,766.18,3830.9,268.16,0
+INV-100065,10/26/2025,Marketing Partners 21 Ltd,US,PO-87743,60,2,Marketing item 341,Marketing,2,3082.29,6164.58,431.52,0
+INV-100065,10/26/2025,Marketing Partners 21 Ltd,US,PO-87743,60,3,Marketing item 382,Marketing,3,119.94,359.82,25.19,0
+INV-100065,10/26/2025,Marketing Partners 21 Ltd,US,PO-87743,60,4,Marketing item 378,Marketing,1,4355.54,4355.54,304.89,0
+INV-100065,10/26/2025,Marketing Partners 21 Ltd,US,PO-87743,60,5,Marketing item 561,Marketing,2,1013.15,2026.3,141.84,0
+INV-100065,10/26/2025,Marketing Partners 21 Ltd,US,PO-87743,60,6,Marketing item 921,Marketing,3,3378.79,10136.37,709.55,0
+INV-100065,10/26/2025,Marketing Partners 21 Ltd,US,PO-87743,60,7,Marketing item 195,Marketing,1,438.88,438.88,30.72,0
+INV-100065,10/26/2025,Marketing Partners 21 Ltd,US,PO-87743,60,8,Marketing item 710,Marketing,1,986.57,986.57,69.06,0
+INV-100066,9/20/2025,Travel Partners 02 Ltd,US,PO-78625,60,1,Travel item 547,Travel,2,147.85,295.7,20.7,0
+INV-100066,9/20/2025,Travel Partners 02 Ltd,US,PO-78625,60,2,Consulting item 202,Consulting,54,214.91,11605.14,812.36,0
+INV-100066,9/20/2025,Travel Partners 02 Ltd,US,PO-78625,60,3,Office Supplies item 750,Office Supplies,20,16.68,333.6,23.35,0
+INV-100067,5/10/2025,Office Partners 09 Ltd,DE,PO-94440,15,1,Office Supplies item 759,Office Supplies,26,52.79,1372.54,260.78,0
+INV-100067,5/10/2025,Office Partners 09 Ltd,DE,PO-94440,15,2,Office Supplies item 139,Office Supplies,24,85.55,2053.2,390.11,0
+INV-100067,5/10/2025,Office Partners 09 Ltd,DE,PO-94440,15,3,Office Supplies item 220,Office Supplies,30,15.69,470.7,89.43,0
+INV-100067,5/10/2025,Office Partners 09 Ltd,DE,PO-94440,15,4,Office Supplies item 300,Office Supplies,17,35.25,599.25,113.86,0
+INV-100068,6/30/2025,Consulting Partners 29 Ltd,CA,,30,1,Consulting item 125,Consulting,39,106.97,4171.83,542.34,0
+INV-100068,6/30/2025,Consulting Partners 29 Ltd,CA,,30,2,Consulting item 398,Consulting,50,162.25,8112.5,1054.62,0
+INV-100068,6/30/2025,Consulting Partners 29 Ltd,CA,,30,3,Consulting item 960,Consulting,49,130.5,6394.5,831.29,0
+INV-100068,6/30/2025,Consulting Partners 29 Ltd,CA,,30,4,Consulting item 207,Consulting,42,221.63,9308.46,1210.1,0
+INV-100068,6/30/2025,Consulting Partners 29 Ltd,CA,,30,5,Consulting item 585,Consulting,39,174.64,6810.96,885.42,0
+INV-100068,6/30/2025,Consulting Partners 29 Ltd,CA,,30,6,Logistics item 515,Logistics,7,102.45,717.15,93.23,0
+INV-100068,6/30/2025,Consulting Partners 29 Ltd,CA,,30,7,Consulting item 572,Consulting,37,145.26,5374.62,698.7,0
+INV-100069,6/21/2025,Software Partners 24 Ltd,US,PO-16369,60,1,Software License item 209,Software License,2,1710.98,3421.96,239.54,0
+INV-100069,6/21/2025,Software Partners 24 Ltd,US,PO-16369,60,2,Software License item 783,Software License,6,1590.75,9544.5,668.12,0
+INV-100069,6/21/2025,Software Partners 24 Ltd,US,PO-16369,60,3,Software License item 766,Software License,6,1075.84,6455.04,451.85,0
+INV-100069,6/21/2025,Software Partners 24 Ltd,US,PO-16369,60,4,Software License item 990,Software License,9,1629.92,14669.28,1026.85,0
+INV-100069,6/21/2025,Software Partners 24 Ltd,US,PO-16369,60,5,Software License item 644,Software License,8,1391.93,11135.44,779.48,0
+INV-100069,6/21/2025,Software Partners 24 Ltd,US,PO-16369,60,6,Software License item 438,Software License,4,374.88,1499.52,104.97,0
+INV-100069,6/21/2025,Software Partners 24 Ltd,US,PO-16369,60,7,Software License item 149,Software License,3,2040.1,6120.3,428.42,0
+INV-100069,6/21/2025,Software Partners 24 Ltd,US,PO-16369,60,8,Software License item 249,Software License,3,2336.3,7008.9,490.62,0
+INV-100070,4/16/2025,Office Partners 09 Ltd,DE,PO-24633,30,1,Office Supplies item 401,Office Supplies,20,23.83,476.6,90.55,0
+INV-100070,4/16/2025,Office Partners 09 Ltd,DE,PO-24633,30,2,Office Supplies item 676,Office Supplies,22,62.88,1383.36,262.84,0
+INV-100070,4/16/2025,Office Partners 09 Ltd,DE,PO-24633,30,3,Office Supplies item 717,Office Supplies,17,28.89,491.13,93.31,0
+INV-100070,4/16/2025,Office Partners 09 Ltd,DE,PO-24633,30,4,Office Supplies item 455,Office Supplies,21,9.35,196.35,37.31,0
+INV-100070,4/16/2025,Office Partners 09 Ltd,DE,PO-24633,30,5,Office Supplies item 209,Office Supplies,17,25.23,428.91,81.49,0
+INV-100070,4/16/2025,Office Partners 09 Ltd,DE,PO-24633,30,6,Office Supplies item 533,Office Supplies,16,15.56,248.96,47.3,0
+INV-100071,2/2/2025,Logistics Partners 04 Ltd,US,PO-12007,45,1,Logistics item 468,Logistics,13,73.82,959.66,67.18,0
+INV-100071,2/2/2025,Logistics Partners 04 Ltd,US,PO-12007,45,2,Logistics item 604,Logistics,17,35.47,602.99,42.21,0
+INV-100072,7/29/2025,Marketing Partners 21 Ltd,US,PO-45620,30,1,Marketing item 694,Marketing,1,118.65,118.65,8.31,0
+INV-100072,7/29/2025,Marketing Partners 21 Ltd,US,PO-45620,30,2,Marketing item 740,Marketing,1,245.95,245.95,17.22,0
+INV-100072,7/29/2025,Marketing Partners 21 Ltd,US,PO-45620,30,3,Office Supplies item 445,Office Supplies,24,13.55,325.2,22.76,0
+INV-100072,7/29/2025,Marketing Partners 21 Ltd,US,PO-45620,30,4,Marketing item 264,Marketing,1,687.17,687.17,48.1,0
+INV-100073,5/11/2025,Global Solutions Group 5,PA,,7,1,Travel item 214,Travel,6,176.64,1059.84,0,0
+INV-100073,5/11/2025,Global Solutions Group 5,PA,,7,2,Travel item 561,Travel,10,279.63,2796.3,0,1
+INV-100073,5/11/2025,Global Solutions Group 5,PA,,7,3,Travel item 283,Travel,1,1749.33,1749.33,0,1
+INV-100073,5/11/2025,Global Solutions Group 5,PA,,7,4,Travel item 295,Travel,1,2500,2500,0,1
+INV-100073,5/11/2025,Global Solutions Group 5,PA,,7,5,Travel item 263,Travel,2,165.46,330.92,0,0
+INV-100074,6/7/2025,Software Partners 11 Ltd,US,,60,1,Software License item 346,Software License,2,864.77,1729.54,121.07,0
+INV-100074,6/7/2025,Software Partners 11 Ltd,US,,60,2,Software License item 130,Software License,5,404.42,2022.1,141.55,0
+INV-100074,6/7/2025,Software Partners 11 Ltd,US,,60,3,Software License item 808,Software License,5,350.26,1751.3,122.59,0
+INV-100074,6/7/2025,Software Partners 11 Ltd,US,,60,4,Software License item 216,Software License,5,180.07,900.35,63.02,0
+INV-100074,6/7/2025,Software Partners 11 Ltd,US,,60,5,Software License item 703,Software License,3,1958.16,5874.48,411.21,0
+INV-100074,6/7/2025,Software Partners 11 Ltd,US,,60,6,Software License item 797,Software License,10,461.45,4614.5,323.02,0
+INV-100075,4/30/2025,Consulting Partners 15 Ltd,IN,PO-71005,60,1,Consulting item 582,Consulting,46,189.59,8721.14,1569.81,0
+INV-100076,5/2/2025,Facilities Partners 38 Ltd,IN,PO-81595,60,1,Facilities item 934,Facilities,4,234.29,937.16,168.69,0
+INV-100076,5/2/2025,Facilities Partners 38 Ltd,IN,PO-81595,60,2,Facilities item 983,Facilities,7,725.48,5078.36,914.1,0
+INV-100076,5/2/2025,Facilities Partners 38 Ltd,IN,PO-81595,60,3,Facilities item 259,Facilities,3,209.53,628.59,113.15,0
+INV-100076,5/2/2025,Facilities Partners 38 Ltd,IN,PO-81595,60,4,Facilities item 832,Facilities,1,112.17,112.17,20.19,0
+INV-100076,5/2/2025,Facilities Partners 38 Ltd,IN,PO-81595,60,5,Facilities item 341,Facilities,3,552.84,1658.52,298.53,0
+INV-100077,7/16/2025,Logistics Partners 27 Ltd,US,PO-68665,60,1,Logistics item 501,Logistics,8,87.68,701.44,49.1,0
+INV-100077,7/16/2025,Logistics Partners 27 Ltd,US,PO-68665,60,2,Logistics item 431,Logistics,12,127.33,1527.96,106.96,0
+INV-100077,7/16/2025,Logistics Partners 27 Ltd,US,PO-68665,60,3,Logistics item 523,Logistics,11,104.57,1150.27,80.52,0
+INV-100078,4/13/2025,Software Partners 39 Ltd,GB,PO-46544,60,1,IT Hardware item 312,IT Hardware,5,507.09,2535.45,507.09,0
+INV-100078,4/13/2025,Software Partners 39 Ltd,GB,PO-46544,60,2,Software License item 177,Software License,6,1606.15,9636.9,1927.38,0
+INV-100078,4/13/2025,Software Partners 39 Ltd,GB,PO-46544,60,3,Software License item 888,Software License,6,1369.48,8216.88,1643.38,0
+INV-100078,4/13/2025,Software Partners 39 Ltd,GB,PO-46544,60,4,Software License item 733,Software License,4,1936.35,7745.4,1549.08,0
+INV-100078,4/13/2025,Software Partners 39 Ltd,GB,PO-46544,60,5,Software License item 198,Software License,4,672.03,2688.12,537.62,0
+INV-100078,4/13/2025,Software Partners 39 Ltd,GB,PO-46544,60,6,Software License item 368,Software License,6,1127.48,6764.88,1352.98,0
+INV-100078,4/13/2025,Software Partners 39 Ltd,GB,PO-46544,60,7,Software License item 344,Software License,6,610.01,3660.06,732.01,0
+INV-100079,8/17/2025,Marketing Partners 18 Ltd,GB,,7,1,Marketing item 410,Marketing,1,462.76,462.76,92.55,0
+INV-100079,8/17/2025,Marketing Partners 18 Ltd,GB,,7,2,Marketing item 753,Marketing,2,677.81,1355.62,271.12,0
+INV-100079,8/17/2025,Marketing Partners 18 Ltd,GB,,7,3,Marketing item 416,Marketing,1,2226.74,2226.74,445.35,1
+INV-100079,8/17/2025,Marketing Partners 18 Ltd,GB,,7,4,IT Hardware item 901,IT Hardware,1,2500,2500,500,1
+INV-100079,8/17/2025,Marketing Partners 18 Ltd,GB,,7,5,Marketing item 758,Marketing,7,260.35,1822.45,364.49,1
+INV-100079,8/17/2025,Marketing Partners 18 Ltd,GB,,7,6,Marketing item 101,Marketing,8,365.54,2924.32,584.86,1
+INV-100079,8/17/2025,Marketing Partners 18 Ltd,GB,,7,7,Marketing item 378,Marketing,8,365.54,2924.32,584.86,1
+INV-100079,8/17/2025,Marketing Partners 18 Ltd,GB,,7,8,Marketing item 890,Marketing,1,371.48,371.48,74.3,1
+INV-100080,7/21/2025,Marketing Partners 06 Ltd,GB,PO-35174,60,1,Marketing item 818,Marketing,1,973.38,973.38,194.68,0
+INV-100080,7/21/2025,Marketing Partners 06 Ltd,GB,PO-35174,60,2,Marketing item 682,Marketing,1,942.61,942.61,188.52,0
+INV-100080,7/21/2025,Marketing Partners 06 Ltd,GB,PO-35174,60,3,Marketing item 612,Marketing,1,298.38,298.38,59.68,0
+INV-100080,7/21/2025,Marketing Partners 06 Ltd,GB,PO-35174,60,4,Marketing item 173,Marketing,1,404.1,404.1,80.82,0
+INV-100080,7/21/2025,Marketing Partners 06 Ltd,GB,PO-35174,60,5,Marketing item 175,Marketing,1,933.46,933.46,186.69,0
+INV-100080,7/21/2025,Marketing Partners 06 Ltd,GB,PO-35174,60,6,IT Hardware item 431,IT Hardware,4,630.5,2522,504.4,0
+INV-100080,7/21/2025,Marketing Partners 06 Ltd,GB,PO-35174,60,7,Marketing item 546,Marketing,1,767.07,767.07,153.41,0
+INV-100081,1/22/2025,Consulting Partners 15 Ltd,IN,PO-23338,60,1,Consulting item 146,Consulting,49,194.99,9554.51,1719.81,0
+INV-100081,1/22/2025,Consulting Partners 15 Ltd,IN,PO-23338,60,2,Consulting item 996,Consulting,34,188.43,6406.62,1153.19,0
+INV-100082,9/30/2025,Marketing Partners 36 Ltd,US,PO-30208,60,1,Marketing item 318,Marketing,1,469.79,469.79,32.89,0
+INV-100082,9/30/2025,Marketing Partners 36 Ltd,US,PO-30208,60,2,Marketing item 973,Marketing,1,380.23,380.23,26.62,0
+INV-100082,9/30/2025,Marketing Partners 36 Ltd,US,PO-30208,60,3,Marketing item 342,Marketing,1,234.71,234.71,16.43,0
+INV-100082,9/30/2025,Marketing Partners 36 Ltd,US,PO-30208,60,4,Marketing item 284,Marketing,2,1182.97,2365.94,165.62,0
+INV-100082,9/30/2025,Marketing Partners 36 Ltd,US,PO-30208,60,5,Marketing item 462,Marketing,2,1884.37,3768.74,263.81,0
+INV-100083,8/15/2025,Software Partners 11 Ltd,US,PO-34189,45,1,IT Hardware item 249,IT Hardware,5,845.86,4229.3,296.05,0
+INV-100083,8/15/2025,Software Partners 11 Ltd,US,PO-34189,45,2,Software License item 689,Software License,4,1873.76,7495.04,524.65,0
+INV-100083,8/15/2025,Software Partners 11 Ltd,US,PO-34189,45,3,Software License item 885,Software License,6,1283.83,7702.98,539.21,0
+INV-100083,8/15/2025,Software Partners 11 Ltd,US,PO-34189,45,4,Software License item 218,Software License,8,1312.16,10497.28,734.81,0
+INV-100084,2/23/2025,Logistics Partners 27 Ltd,US,PO-26244,30,1,Logistics item 627,Logistics,14,54.05,756.7,52.97,0
+INV-100085,7/31/2025,Global Solutions Group 8,PA,,30,1,IT Hardware item 178,IT Hardware,1,4801.05,4801.05,0,1
+INV-100085,7/31/2025,Global Solutions Group 8,PA,,30,2,IT Hardware item 617,IT Hardware,50,848.03,42401.5,0,1
+INV-100085,7/31/2025,Global Solutions Group 8,PA,,30,3,IT Hardware item 687,IT Hardware,1,4946.65,4946.65,0,1
+INV-100085,7/31/2025,Global Solutions Group 8,PA,,30,4,IT Hardware item 443,IT Hardware,4,675.05,2700.2,0,0
+INV-100085,7/31/2025,Global Solutions Group 8,PA,,30,5,IT Hardware item 826,IT Hardware,1,4957.15,4957.15,0,1
+INV-100085,7/31/2025,Global Solutions Group 8,PA,,30,6,IT Hardware item 254,IT Hardware,3,719.77,2159.31,0,0
+INV-100086,7/7/2025,Logistics Partners 04 Ltd,US,PO-88831,45,1,Logistics item 712,Logistics,9,74.11,666.99,46.69,0
+INV-100087,4/13/2025,Logistics Partners 34 Ltd,US,,30,1,Logistics item 278,Logistics,13,58.32,758.16,53.07,0
+INV-100087,4/13/2025,Logistics Partners 34 Ltd,US,,30,2,Logistics item 201,Logistics,1,4980.69,4980.69,348.65,1
+INV-100087,4/13/2025,Logistics Partners 34 Ltd,US,,30,3,Logistics item 943,Logistics,7,38.64,270.48,18.93,0
+INV-100088,7/26/2025,Software Partners 10 Ltd,US,PO-17726,45,1,IT Hardware item 884,IT Hardware,2,1840.61,3681.22,257.69,0
+INV-100088,7/26/2025,Software Partners 10 Ltd,US,PO-17726,45,2,Software License item 152,Software License,10,484.49,4844.9,339.14,0
+INV-100088,7/26/2025,Software Partners 10 Ltd,US,PO-17726,45,3,Marketing item 136,Marketing,1,160.2,160.2,11.21,0
+INV-100089,11/16/2025,Facilities Partners 30 Ltd,GB,,30,1,Facilities item 134,Facilities,4,176.69,706.76,141.35,0
+INV-100089,11/16/2025,Facilities Partners 30 Ltd,GB,,30,2,Facilities item 682,Facilities,4,276.4,1105.6,221.12,0
+INV-100089,11/16/2025,Facilities Partners 30 Ltd,GB,,30,3,Facilities item 584,Facilities,3,289.07,867.21,173.44,0
+INV-100089,11/16/2025,Facilities Partners 30 Ltd,GB,,30,4,Facilities item 326,Facilities,3,516.33,1548.99,309.8,0
+INV-100089,11/16/2025,Facilities Partners 30 Ltd,GB,,30,5,Facilities item 335,Facilities,4,115.73,462.92,92.58,0
+INV-100089,11/16/2025,Facilities Partners 30 Ltd,GB,,30,6,Consulting item 890,Consulting,45,91.73,4127.85,825.57,0
+INV-100090,10/29/2025,Software Partners 39 Ltd,GB,PO-47818,60,1,Software License item 727,Software License,8,1151.1,9208.8,1841.76,0
+INV-100090,10/29/2025,Software Partners 39 Ltd,GB,PO-47818,60,2,Software License item 450,Software License,3,744.47,2233.41,446.68,0
+INV-100090,10/29/2025,Software Partners 39 Ltd,GB,PO-47818,60,3,Software License item 453,Software License,5,1541.37,7706.85,1541.37,0
+INV-100091,6/8/2025,Facilities Partners 32 Ltd,US,PO-90629,15,1,Facilities item 104,Facilities,6,59.52,357.12,25,0
+INV-100091,6/8/2025,Facilities Partners 32 Ltd,US,PO-90629,15,2,Facilities item 794,Facilities,4,99.26,397.04,27.79,0
+INV-100091,6/8/2025,Facilities Partners 32 Ltd,US,PO-90629,15,3,Facilities item 234,Facilities,3,189.93,569.79,39.89,0
+INV-100091,6/8/2025,Facilities Partners 32 Ltd,US,PO-90629,15,4,Facilities item 725,Facilities,2,280.37,560.74,39.25,0
+INV-100091,6/8/2025,Facilities Partners 32 Ltd,US,PO-90629,15,5,Facilities item 408,Facilities,1,228.56,228.56,16,0
+INV-100091,6/8/2025,Facilities Partners 32 Ltd,US,PO-90629,15,6,Logistics item 315,Logistics,15,111.81,1677.15,117.4,0
+INV-100091,6/8/2025,Facilities Partners 32 Ltd,US,PO-90629,15,7,Facilities item 266,Facilities,3,128.46,385.38,26.98,0
+INV-100092,6/25/2025,Software Partners 10 Ltd,US,PO-78358,15,1,Logistics item 248,Logistics,12,217.91,2614.92,183.04,0
+INV-100092,6/25/2025,Software Partners 10 Ltd,US,PO-78358,15,2,Software License item 894,Software License,3,611.77,1835.31,128.47,0
+INV-100093,6/28/2025,Software Partners 11 Ltd,US,,7,1,Software License item 753,Software License,1,5000,5000,350,1
+INV-100094,5/24/2025,Global Solutions Group 6,PA,,7,1,Office Supplies item 339,Office Supplies,17,12.41,210.97,0,1
+INV-100094,5/24/2025,Global Solutions Group 6,PA,,7,2,Office Supplies item 355,Office Supplies,1,4985.51,4985.51,0,1
+INV-100094,5/24/2025,Global Solutions Group 6,PA,,7,3,Travel item 893,Travel,2,476.01,952.02,0,0
+INV-100094,5/24/2025,Global Solutions Group 6,PA,,7,4,Office Supplies item 327,Office Supplies,1,4884.77,4884.77,0,1
+INV-100094,5/24/2025,Global Solutions Group 6,PA,,7,5,Office Supplies item 475,Office Supplies,13,15.46,200.98,0,0
+INV-100095,4/14/2025,Global Solutions Group 7,CY,,7,1,Consulting item 789,Consulting,33,146.49,4834.17,0,0
+INV-100095,4/14/2025,Global Solutions Group 7,CY,,7,2,Consulting item 500,Consulting,42,1211.21,50870.82,0,1
+INV-100095,4/14/2025,Global Solutions Group 7,CY,,7,3,Consulting item 990,Consulting,42,1211.21,50870.82,0,1
+INV-100096,5/8/2025,Logistics Partners 34 Ltd,US,PO-34389,15,1,Logistics item 597,Logistics,11,103.21,1135.31,79.47,0
+INV-100096,5/8/2025,Logistics Partners 34 Ltd,US,PO-34389,15,2,Logistics item 778,Logistics,11,69.62,765.82,53.61,0
+INV-100096,5/8/2025,Logistics Partners 34 Ltd,US,PO-34389,15,3,Logistics item 892,Logistics,6,50.25,301.5,21.11,0
+INV-100096,5/8/2025,Logistics Partners 34 Ltd,US,PO-34389,15,4,Logistics item 865,Logistics,9,216.1,1944.9,136.14,0
+INV-100096,5/8/2025,Logistics Partners 34 Ltd,US,PO-34389,15,5,Logistics item 803,Logistics,6,137.42,824.52,57.72,0
+INV-100097,3/26/2025,Facilities Partners 32 Ltd,US,PO-62084,15,1,Travel item 513,Travel,1,208.1,208.1,14.57,0
+INV-100097,3/26/2025,Facilities Partners 32 Ltd,US,PO-62084,15,2,Facilities item 962,Facilities,5,56.18,280.9,19.66,0
+INV-100097,3/26/2025,Facilities Partners 32 Ltd,US,PO-62084,15,3,Facilities item 559,Facilities,4,375.91,1503.64,105.25,0
+INV-100097,3/26/2025,Facilities Partners 32 Ltd,US,PO-62084,15,4,Facilities item 737,Facilities,4,325.85,1303.4,91.24,0
+INV-100097,3/26/2025,Facilities Partners 32 Ltd,US,PO-62084,15,5,Facilities item 437,Facilities,6,86.66,519.96,36.4,0
+INV-100098,4/7/2025,Software Partners 22 Ltd,DE,PO-21224,30,1,Software License item 678,Software License,5,635.66,3178.3,603.88,0
+INV-100098,4/7/2025,Software Partners 22 Ltd,DE,PO-21224,30,2,Software License item 954,Software License,4,372.09,1488.36,282.79,0
+INV-100099,2/12/2025,Software Partners 26 Ltd,US,PO-36624,60,1,Software License item 381,Software License,3,1926.59,5779.77,404.58,0
+INV-100100,5/23/2025,Travel Partners 37 Ltd,GB,,60,1,Travel item 722,Travel,4,143.35,573.4,114.68,0
+INV-100100,5/23/2025,Travel Partners 37 Ltd,GB,,60,2,Travel item 425,Travel,1,1146.17,1146.17,229.23,0
+INV-100100,5/23/2025,Travel Partners 37 Ltd,GB,,60,3,Travel item 528,Travel,3,139.65,418.95,83.79,0
+INV-100100,5/23/2025,Travel Partners 37 Ltd,GB,,60,4,Travel item 956,Travel,2,446.38,892.76,178.55,0
+INV-100100,5/23/2025,Travel Partners 37 Ltd,GB,,60,5,Travel item 479,Travel,2,241.68,483.36,96.67,0
+INV-100100,5/23/2025,Travel Partners 37 Ltd,GB,,60,6,Travel item 430,Travel,1,367.72,367.72,73.54,0
+INV-100100,5/23/2025,Travel Partners 37 Ltd,GB,,60,7,Travel item 643,Travel,2,463.52,927.04,185.41,0
+INV-100100,5/23/2025,Travel Partners 37 Ltd,GB,,60,8,Travel item 898,Travel,2,471.54,943.08,188.62,0
+INV-100101,3/30/2025,Travel Partners 37 Ltd,GB,PO-38921,60,1,Travel item 627,Travel,3,200.87,602.61,120.52,0
+INV-100101,3/30/2025,Travel Partners 37 Ltd,GB,PO-38921,60,2,Travel item 916,Travel,1,940.7,940.7,188.14,0
+INV-100101,3/30/2025,Travel Partners 37 Ltd,GB,PO-38921,60,3,Travel item 259,Travel,2,190.43,380.86,76.17,0
+INV-100101,3/30/2025,Travel Partners 37 Ltd,GB,PO-38921,60,4,Travel item 281,Travel,4,398.03,1592.12,318.42,0
+INV-100101,3/30/2025,Travel Partners 37 Ltd,GB,PO-38921,60,5,Travel item 732,Travel,1,173.61,173.61,34.72,0
+INV-100101,3/30/2025,Travel Partners 37 Ltd,GB,PO-38921,60,6,Travel item 424,Travel,1,547.9,547.9,109.58,0
+INV-100101,3/30/2025,Travel Partners 37 Ltd,GB,PO-38921,60,7,Consulting item 594,Consulting,37,237.78,8797.86,1759.57,0
+INV-100102,6/8/2025,Travel Partners 25 Ltd,CA,PO-26494,60,1,Travel item 731,Travel,2,204.91,409.82,53.28,0
+INV-100103,6/8/2025,IT Partners 08 Ltd,US,PO-40815,45,1,IT Hardware item 321,IT Hardware,6,197.8,1186.8,83.08,0
+INV-100103,6/8/2025,IT Partners 08 Ltd,US,PO-40815,45,2,IT Hardware item 317,IT Hardware,2,347.22,694.44,48.61,0
+INV-100103,6/8/2025,IT Partners 08 Ltd,US,PO-40815,45,3,IT Hardware item 288,IT Hardware,2,1204.46,2408.92,168.62,0
+INV-100104,11/8/2025,Marketing Partners 35 Ltd,DE,PO-14157,60,1,Marketing item 124,Marketing,1,1868.36,1868.36,354.99,0
+INV-100104,11/8/2025,Marketing Partners 35 Ltd,DE,PO-14157,60,2,Marketing item 127,Marketing,1,635.49,635.49,120.74,0
+INV-100104,11/8/2025,Marketing Partners 35 Ltd,DE,PO-14157,60,3,Marketing item 263,Marketing,1,391.41,391.41,74.37,0
+INV-100104,11/8/2025,Marketing Partners 35 Ltd,DE,PO-14157,60,4,Marketing item 567,Marketing,2,410.44,820.88,155.97,0
+INV-100104,11/8/2025,Marketing Partners 35 Ltd,DE,PO-14157,60,5,Travel item 898,Travel,1,479.91,479.91,91.18,0
+INV-100104,11/8/2025,Marketing Partners 35 Ltd,DE,PO-14157,60,6,Marketing item 512,Marketing,1,1742.17,1742.17,331.01,0
+INV-100104,11/8/2025,Marketing Partners 35 Ltd,DE,PO-14157,60,7,Marketing item 335,Marketing,1,582.25,582.25,110.63,0
+INV-100104,11/8/2025,Marketing Partners 35 Ltd,DE,PO-14157,60,8,Marketing item 692,Marketing,1,515.33,515.33,97.91,0
+INV-100105,3/27/2025,Logistics Partners 01 Ltd,DE,PO-11426,15,1,Logistics item 164,Logistics,13,172.8,2246.4,426.82,0
+INV-100105,3/27/2025,Logistics Partners 01 Ltd,DE,PO-11426,15,2,Logistics item 989,Logistics,13,156.39,2033.07,386.28,0
+INV-100105,3/27/2025,Logistics Partners 01 Ltd,DE,PO-11426,15,3,Logistics item 561,Logistics,10,85.77,857.7,162.96,0
+INV-100105,3/27/2025,Logistics Partners 01 Ltd,DE,PO-11426,15,4,Logistics item 822,Logistics,3,166.54,499.62,94.93,0
+INV-100105,3/27/2025,Logistics Partners 01 Ltd,DE,PO-11426,15,5,Logistics item 108,Logistics,11,101.81,1119.91,212.78,0
+INV-100105,3/27/2025,Logistics Partners 01 Ltd,DE,PO-11426,15,6,Logistics item 652,Logistics,7,32.18,225.26,42.8,0
+INV-100105,3/27/2025,Logistics Partners 01 Ltd,DE,PO-11426,15,7,Logistics item 417,Logistics,8,135.93,1087.44,206.61,0
+INV-100106,4/21/2025,Consulting Partners 29 Ltd,CA,PO-72948,60,1,IT Hardware item 792,IT Hardware,1,254.52,254.52,33.09,0
+INV-100107,11/22/2025,Marketing Partners 36 Ltd,US,PO-68282,45,1,Consulting item 549,Consulting,36,177.12,6376.32,446.34,0
+INV-100108,11/7/2025,Logistics Partners 27 Ltd,US,PO-17621,15,1,Logistics item 416,Logistics,8,142.63,1141.04,79.87,0
+INV-100108,11/7/2025,Logistics Partners 27 Ltd,US,PO-17621,15,2,Logistics item 873,Logistics,7,79.78,558.46,39.09,0
+INV-100109,7/29/2025,Facilities Partners 05 Ltd,CA,PO-54740,45,1,Facilities item 798,Facilities,4,221.32,885.28,115.09,0
+INV-100109,7/29/2025,Facilities Partners 05 Ltd,CA,PO-54740,45,2,Facilities item 383,Facilities,2,439.24,878.48,114.2,0
+INV-100109,7/29/2025,Facilities Partners 05 Ltd,CA,PO-54740,45,3,Facilities item 238,Facilities,6,1477.69,8866.14,1152.6,0
+INV-100109,7/29/2025,Facilities Partners 05 Ltd,CA,PO-54740,45,4,Facilities item 271,Facilities,4,151.53,606.12,78.8,0
+INV-100109,7/29/2025,Facilities Partners 05 Ltd,CA,PO-54740,45,5,Facilities item 626,Facilities,5,463.18,2315.9,301.07,0
+INV-100109,7/29/2025,Facilities Partners 05 Ltd,CA,PO-54740,45,6,Facilities item 833,Facilities,4,136.68,546.72,71.07,0
+INV-100109,7/29/2025,Facilities Partners 05 Ltd,CA,PO-54740,45,7,Facilities item 425,Facilities,7,1067.91,7475.37,971.8,0
+INV-100110,7/1/2025,Software Partners 10 Ltd,US,PO-28127,45,1,Software License item 394,Software License,4,1208.08,4832.32,338.26,0
+INV-100110,7/1/2025,Software Partners 10 Ltd,US,PO-28127,45,2,Software License item 264,Software License,7,126.79,887.53,62.13,0
+INV-100110,7/1/2025,Software Partners 10 Ltd,US,PO-28127,45,3,Software License item 111,Software License,5,884.9,4424.5,309.72,0
+INV-100110,7/1/2025,Software Partners 10 Ltd,US,PO-28127,45,4,Software License item 575,Software License,5,293.75,1468.75,102.81,0
+INV-100110,7/1/2025,Software Partners 10 Ltd,US,PO-28127,45,5,Facilities item 485,Facilities,4,134.47,537.88,37.65,0
+INV-100110,7/1/2025,Software Partners 10 Ltd,US,PO-28127,45,6,Software License item 557,Software License,3,311.52,934.56,65.42,0
+INV-100111,4/8/2025,Logistics Partners 34 Ltd,US,PO-22350,45,1,Logistics item 640,Logistics,11,141.24,1553.64,108.75,0
+INV-100111,4/8/2025,Logistics Partners 34 Ltd,US,PO-22350,45,2,Logistics item 460,Logistics,4,67.72,270.88,18.96,0
+INV-100111,4/8/2025,Logistics Partners 34 Ltd,US,PO-22350,45,3,Logistics item 436,Logistics,12,90.26,1083.12,75.82,0
+INV-100112,3/23/2025,Facilities Partners 32 Ltd,US,PO-32714,15,1,Facilities item 914,Facilities,4,279.69,1118.76,78.31,0
+INV-100113,2/10/2025,Marketing Partners 07 Ltd,US,PO-36623,15,1,Software License item 359,Software License,4,617.86,2471.44,173,0
+INV-100113,2/10/2025,Marketing Partners 07 Ltd,US,PO-36623,15,2,Marketing item 590,Marketing,1,851.29,851.29,59.59,0
+INV-100113,2/10/2025,Marketing Partners 07 Ltd,US,PO-36623,15,3,Marketing item 934,Marketing,3,928.33,2784.99,194.95,0
+INV-100113,2/10/2025,Marketing Partners 07 Ltd,US,PO-36623,15,4,Marketing item 998,Marketing,1,558.9,558.9,39.12,0
+INV-100113,2/10/2025,Marketing Partners 07 Ltd,US,PO-36623,15,5,Marketing item 665,Marketing,1,730.54,730.54,51.14,0
+INV-100113,2/10/2025,Marketing Partners 07 Ltd,US,PO-36623,15,6,Marketing item 714,Marketing,1,1068.43,1068.43,74.79,0
+INV-100113,2/10/2025,Marketing Partners 07 Ltd,US,PO-36623,15,7,Marketing item 752,Marketing,1,474.26,474.26,33.2,0
+INV-100114,6/1/2025,Logistics Partners 13 Ltd,CA,PO-41120,30,1,Logistics item 309,Logistics,8,200.53,1604.24,208.55,0
+INV-100114,6/1/2025,Logistics Partners 13 Ltd,CA,PO-41120,30,2,Logistics item 352,Logistics,8,139.13,1113.04,144.7,0
+INV-100115,8/27/2025,Software Partners 24 Ltd,US,PO-90115,60,1,Software License item 396,Software License,2,753.59,1507.18,105.5,0
+INV-100115,8/27/2025,Software Partners 24 Ltd,US,PO-90115,60,2,Software License item 643,Software License,3,1448.02,4344.06,304.08,0
+INV-100116,4/30/2025,Office Partners 09 Ltd,DE,PO-10248,15,1,Office Supplies item 277,Office Supplies,17,8.96,152.32,28.94,0
+INV-100116,4/30/2025,Office Partners 09 Ltd,DE,PO-10248,15,2,Office Supplies item 494,Office Supplies,25,16.6,415,78.85,0
+INV-100117,5/17/2025,Marketing Partners 16 Ltd,CA,PO-85447,45,1,Marketing item 534,Marketing,1,1170.15,1170.15,152.12,0
+INV-100117,5/17/2025,Marketing Partners 16 Ltd,CA,PO-85447,45,2,Marketing item 953,Marketing,1,1756.94,1756.94,228.4,0
+INV-100117,5/17/2025,Marketing Partners 16 Ltd,CA,PO-85447,45,3,Marketing item 588,Marketing,1,332.38,332.38,43.21,0
+INV-100117,5/17/2025,Marketing Partners 16 Ltd,CA,PO-85447,45,4,Marketing item 254,Marketing,1,1446.16,1446.16,188,0
+INV-100117,5/17/2025,Marketing Partners 16 Ltd,CA,PO-85447,45,5,Marketing item 949,Marketing,1,2000.9,2000.9,260.12,0
+INV-100117,5/17/2025,Marketing Partners 16 Ltd,CA,PO-85447,45,6,Marketing item 611,Marketing,1,2874.98,2874.98,373.75,0
+INV-100118,1/18/2025,Marketing Partners 35 Ltd,DE,PO-71117,15,1,Marketing item 483,Marketing,1,877.63,877.63,166.75,0
+INV-100118,1/18/2025,Marketing Partners 35 Ltd,DE,PO-71117,15,2,Marketing item 844,Marketing,3,374.96,1124.88,213.73,0
+INV-100118,1/18/2025,Marketing Partners 35 Ltd,DE,PO-71117,15,3,Marketing item 320,Marketing,1,238.73,238.73,45.36,0
+INV-100118,1/18/2025,Marketing Partners 35 Ltd,DE,PO-71117,15,4,Marketing item 424,Marketing,2,691.77,1383.54,262.87,0
+INV-100118,1/18/2025,Marketing Partners 35 Ltd,DE,PO-71117,15,5,Software License item 539,Software License,6,170.95,1025.7,194.88,0
+INV-100118,1/18/2025,Marketing Partners 35 Ltd,DE,PO-71117,15,6,Marketing item 327,Marketing,2,242.05,484.1,91.98,0
+INV-100118,1/18/2025,Marketing Partners 35 Ltd,DE,PO-71117,15,7,Marketing item 896,Marketing,1,979.16,979.16,186.04,0
+INV-100118,1/18/2025,Marketing Partners 35 Ltd,DE,PO-71117,15,8,Marketing item 610,Marketing,1,1748.51,1748.51,332.22,0
+INV-100119,8/5/2025,Facilities Partners 30 Ltd,GB,PO-84865,30,1,Facilities item 237,Facilities,5,322.82,1614.1,322.82,0
+INV-100119,8/5/2025,Facilities Partners 30 Ltd,GB,PO-84865,30,2,Facilities item 465,Facilities,2,260.54,521.08,104.22,0
+INV-100119,8/5/2025,Facilities Partners 30 Ltd,GB,PO-84865,30,3,Facilities item 684,Facilities,5,344.14,1720.7,344.14,0
+INV-100119,8/5/2025,Facilities Partners 30 Ltd,GB,PO-84865,30,4,Facilities item 520,Facilities,6,191.1,1146.6,229.32,0
+INV-100119,8/5/2025,Facilities Partners 30 Ltd,GB,PO-84865,30,5,Facilities item 985,Facilities,4,507.43,2029.72,405.94,0
+INV-100119,8/5/2025,Facilities Partners 30 Ltd,GB,PO-84865,30,6,Consulting item 809,Consulting,50,61.88,3094,618.8,0
+INV-100119,8/5/2025,Facilities Partners 30 Ltd,GB,PO-84865,30,7,Facilities item 178,Facilities,4,160,640,128,0
+INV-100119,8/5/2025,Facilities Partners 30 Ltd,GB,PO-84865,30,8,Facilities item 622,Facilities,6,61.76,370.56,74.11,0
+INV-100120,10/6/2025,Logistics Partners 13 Ltd,CA,PO-89742,15,1,Logistics item 634,Logistics,9,40.44,363.96,47.31,0
+INV-100120,10/6/2025,Logistics Partners 13 Ltd,CA,PO-89742,15,2,Logistics item 332,Logistics,5,151.02,755.1,98.16,0
+INV-100120,10/6/2025,Logistics Partners 13 Ltd,CA,PO-89742,15,3,Logistics item 555,Logistics,8,91.92,735.36,95.6,0
+INV-100120,10/6/2025,Logistics Partners 13 Ltd,CA,PO-89742,15,4,Office Supplies item 361,Office Supplies,24,27.13,651.12,84.65,0
+INV-100120,10/6/2025,Logistics Partners 13 Ltd,CA,PO-89742,15,5,Logistics item 866,Logistics,6,38.39,230.34,29.94,0
+INV-100120,10/6/2025,Logistics Partners 13 Ltd,CA,PO-89742,15,6,Logistics item 798,Logistics,4,77.64,310.56,40.37,0
+INV-100120,10/6/2025,Logistics Partners 13 Ltd,CA,PO-89742,15,7,Software License item 501,Software License,7,545,3815,495.95,0
+INV-100121,11/5/2025,Facilities Partners 05 Ltd,CA,PO-11965,15,1,Facilities item 370,Facilities,3,269.99,809.97,105.3,0
+INV-100122,8/6/2025,Facilities Partners 33 Ltd,IN,,30,1,Facilities item 131,Facilities,4,514.87,2059.48,370.71,0
+INV-100122,8/6/2025,Facilities Partners 33 Ltd,IN,,30,2,Facilities item 888,Facilities,3,182.86,548.58,98.74,0
+INV-100122,8/6/2025,Facilities Partners 33 Ltd,IN,,30,3,Software License item 881,Software License,2,590.87,1181.74,212.71,0
+INV-100122,8/6/2025,Facilities Partners 33 Ltd,IN,,30,4,Facilities item 402,Facilities,1,120.31,120.31,21.66,0
+INV-100122,8/6/2025,Facilities Partners 33 Ltd,IN,,30,5,Facilities item 456,Facilities,5,164.8,824,148.32,0
+INV-100122,8/6/2025,Facilities Partners 33 Ltd,IN,,30,6,Facilities item 603,Facilities,2,135.98,271.96,48.95,0
+INV-100122,8/6/2025,Facilities Partners 33 Ltd,IN,,30,7,Facilities item 772,Facilities,6,139.46,836.76,150.62,0
+INV-100123,6/30/2025,Software Partners 26 Ltd,US,PO-58385,15,1,Travel item 721,Travel,1,652.13,652.13,45.65,0
+INV-100123,6/30/2025,Software Partners 26 Ltd,US,PO-58385,15,2,Software License item 315,Software License,3,1136.38,3409.14,238.64,0
+INV-100123,6/30/2025,Software Partners 26 Ltd,US,PO-58385,15,3,Software License item 871,Software License,3,430.44,1291.32,90.39,0
+INV-100123,6/30/2025,Software Partners 26 Ltd,US,PO-58385,15,4,Software License item 289,Software License,4,774.27,3097.08,216.8,0
+INV-100123,6/30/2025,Software Partners 26 Ltd,US,PO-58385,15,5,Software License item 584,Software License,3,582.41,1747.23,122.31,0
+INV-100124,11/16/2025,Facilities Partners 32 Ltd,US,PO-39545,30,1,IT Hardware item 779,IT Hardware,1,280.73,280.73,19.65,0
+INV-100124,11/16/2025,Facilities Partners 32 Ltd,US,PO-39545,30,2,Facilities item 161,Facilities,8,338.33,2706.64,189.46,0
+INV-100124,11/16/2025,Facilities Partners 32 Ltd,US,PO-39545,30,3,Facilities item 258,Facilities,3,529.24,1587.72,111.14,0
+INV-100124,11/16/2025,Facilities Partners 32 Ltd,US,PO-39545,30,4,Facilities item 585,Facilities,3,157.05,471.15,32.98,0
+INV-100124,11/16/2025,Facilities Partners 32 Ltd,US,PO-39545,30,5,Facilities item 907,Facilities,4,75.73,302.92,21.2,0
+INV-100124,11/16/2025,Facilities Partners 32 Ltd,US,PO-39545,30,6,Marketing item 806,Marketing,1,929.92,929.92,65.09,0
+INV-100125,1/7/2025,Consulting Partners 28 Ltd,US,PO-33081,15,1,Consulting item 929,Consulting,52,329.59,17138.68,1199.71,0
+INV-100125,1/7/2025,Consulting Partners 28 Ltd,US,PO-33081,15,2,Facilities item 772,Facilities,2,287.84,575.68,40.3,0
+INV-100125,1/7/2025,Consulting Partners 28 Ltd,US,PO-33081,15,3,Consulting item 192,Consulting,47,144.48,6790.56,475.34,0
+INV-100125,1/7/2025,Consulting Partners 28 Ltd,US,PO-33081,15,4,Consulting item 149,Consulting,42,354.89,14905.38,1043.38,0
+INV-100125,1/7/2025,Consulting Partners 28 Ltd,US,PO-33081,15,5,Consulting item 438,Consulting,52,62.37,3243.24,227.03,0
+INV-100125,1/7/2025,Consulting Partners 28 Ltd,US,PO-33081,15,6,Consulting item 969,Consulting,39,124.91,4871.49,341,0
+INV-100125,1/7/2025,Consulting Partners 28 Ltd,US,PO-33081,15,7,Consulting item 785,Consulting,41,194.62,7979.42,558.56,0
+INV-100126,7/11/2025,Logistics Partners 04 Ltd,US,PO-95262,15,1,Logistics item 440,Logistics,12,61.22,734.64,51.42,0
+INV-100126,7/11/2025,Logistics Partners 04 Ltd,US,PO-95262,15,2,Logistics item 252,Logistics,11,42.79,470.69,32.95,0
+INV-100126,7/11/2025,Logistics Partners 04 Ltd,US,PO-95262,15,3,Logistics item 884,Logistics,7,49.65,347.55,24.33,0
+INV-100126,7/11/2025,Logistics Partners 04 Ltd,US,PO-95262,15,4,Office Supplies item 875,Office Supplies,20,37.53,750.6,52.54,0
+INV-100126,7/11/2025,Logistics Partners 04 Ltd,US,PO-95262,15,5,Logistics item 197,Logistics,8,146.23,1169.84,81.89,0
+INV-100126,7/11/2025,Logistics Partners 04 Ltd,US,PO-95262,15,6,Logistics item 952,Logistics,11,56.02,616.22,43.14,0
+INV-100127,8/22/2025,Marketing Partners 16 Ltd,CA,PO-77103,60,1,Marketing item 363,Marketing,1,827.44,827.44,107.57,0
+INV-100127,8/22/2025,Marketing Partners 16 Ltd,CA,PO-77103,60,2,Marketing item 103,Marketing,1,2107.88,2107.88,274.02,0
+INV-100128,2/3/2025,Logistics Partners 34 Ltd,US,PO-36403,60,1,Logistics item 659,Logistics,11,155,1705,119.35,0
+INV-100128,2/3/2025,Logistics Partners 34 Ltd,US,PO-36403,60,2,Logistics item 799,Logistics,6,65.76,394.56,27.62,0
+INV-100128,2/3/2025,Logistics Partners 34 Ltd,US,PO-36403,60,3,Logistics item 446,Logistics,3,102.03,306.09,21.43,0
+INV-100128,2/3/2025,Logistics Partners 34 Ltd,US,PO-36403,60,4,Logistics item 323,Logistics,3,119.34,358.02,25.06,0
+INV-100128,2/3/2025,Logistics Partners 34 Ltd,US,PO-36403,60,5,Logistics item 491,Logistics,7,267.49,1872.43,131.07,0
+INV-100128,2/3/2025,Logistics Partners 34 Ltd,US,PO-36403,60,6,Marketing item 495,Marketing,1,1040.06,1040.06,72.8,0
+INV-100128,2/3/2025,Logistics Partners 34 Ltd,US,PO-36403,60,7,Logistics item 342,Logistics,11,73.11,804.21,56.29,0
+INV-100129,10/11/2025,Marketing Partners 35 Ltd,DE,PO-17708,60,1,Marketing item 130,Marketing,1,4096.05,4096.05,778.25,0
+INV-100130,3/1/2025,Global Solutions Group 6,PA,PO-21626,30,1,Software License item 337,Software License,5,399.58,1997.9,0,0
+INV-100130,3/1/2025,Global Solutions Group 6,PA,PO-21626,30,2,Software License item 991,Software License,1,2500,2500,0,1
+INV-100130,3/1/2025,Global Solutions Group 6,PA,PO-21626,30,3,Office Supplies item 574,Office Supplies,18,5.74,103.32,0,0
+INV-100130,3/1/2025,Global Solutions Group 6,PA,PO-21626,30,4,Office Supplies item 484,Office Supplies,1,1000,1000,0,1
+INV-100130,3/1/2025,Global Solutions Group 6,PA,PO-21626,30,5,Office Supplies item 851,Office Supplies,1,4811.29,4811.29,0,1
+INV-100130,3/1/2025,Global Solutions Group 6,PA,PO-21626,30,6,Office Supplies item 467,Office Supplies,224,60.3,13507.2,0,1
+INV-100130,3/1/2025,Global Solutions Group 6,PA,PO-21626,30,7,Office Supplies item 543,Office Supplies,252,7.46,1879.92,0,1
+INV-100131,5/10/2025,Global Solutions Group 1,VG,,7,1,Facilities item 375,Facilities,5,2199.01,10995.05,0,1
+INV-100131,5/10/2025,Global Solutions Group 1,VG,,7,2,Facilities item 495,Facilities,1,7500,7500,0,1
+INV-100131,5/10/2025,Global Solutions Group 1,VG,,7,3,Logistics item 503,Logistics,12,54.01,648.12,0,0
+INV-100131,5/10/2025,Global Solutions Group 1,VG,,7,4,Facilities item 544,Facilities,1,4950.24,4950.24,0,1
+INV-100131,5/10/2025,Global Solutions Group 1,VG,,7,5,Facilities item 900,Facilities,4,159.86,639.44,0,0
+INV-100131,5/10/2025,Global Solutions Group 1,VG,,7,6,Facilities item 464,Facilities,6,1026.16,6156.96,0,1
+INV-100131,5/10/2025,Global Solutions Group 1,VG,,7,7,Facilities item 885,Facilities,6,1026.16,6156.96,0,1
+INV-100131,5/10/2025,Global Solutions Group 1,VG,,7,8,Facilities item 830,Facilities,6,1026.16,6156.96,0,1
+INV-100132,10/11/2025,Marketing Partners 12 Ltd,DE,PO-49662,30,1,Marketing item 182,Marketing,1,209.29,209.29,39.77,0
+INV-100132,10/11/2025,Marketing Partners 12 Ltd,DE,PO-49662,30,2,Consulting item 171,Consulting,47,94.46,4439.62,843.53,0
+INV-100132,10/11/2025,Marketing Partners 12 Ltd,DE,PO-49662,30,3,Marketing item 773,Marketing,1,560.45,560.45,106.49,0
+INV-100132,10/11/2025,Marketing Partners 12 Ltd,DE,PO-49662,30,4,Marketing item 975,Marketing,2,1320.32,2640.64,501.72,0
+INV-100132,10/11/2025,Marketing Partners 12 Ltd,DE,PO-49662,30,5,Software License item 372,Software License,5,1314.66,6573.3,1248.93,0
+INV-100133,7/18/2025,Consulting Partners 20 Ltd,DE,PO-60704,30,1,Consulting item 934,Consulting,33,137.95,4552.35,864.95,0
+INV-100133,7/18/2025,Consulting Partners 20 Ltd,DE,PO-60704,30,2,Logistics item 238,Logistics,8,76.46,611.68,116.22,0
+INV-100133,7/18/2025,Consulting Partners 20 Ltd,DE,PO-60704,30,3,Consulting item 382,Consulting,36,100.7,3625.2,688.79,0
+INV-100133,7/18/2025,Consulting Partners 20 Ltd,DE,PO-60704,30,4,Consulting item 102,Consulting,37,366.48,13559.76,2576.35,0
+INV-100134,3/28/2025,Global Solutions Group 3,PA,,7,1,IT Hardware item 381,IT Hardware,5,674.26,3371.3,0,0
+INV-100134,3/28/2025,Global Solutions Group 3,PA,,7,2,IT Hardware item 944,IT Hardware,1,2500,2500,0,1
+INV-100134,3/28/2025,Global Solutions Group 3,PA,,7,3,IT Hardware item 410,IT Hardware,33,1121.45,37007.85,0,1
+INV-100134,3/28/2025,Global Solutions Group 3,PA,,7,4,IT Hardware item 105,IT Hardware,1,8277.64,8277.64,0,1
+INV-100134,3/28/2025,Global Solutions Group 3,PA,,7,5,IT Hardware item 998,IT Hardware,4,120.93,483.72,0,0
+INV-100135,9/14/2025,Software Partners 23 Ltd,US,PO-58883,60,1,Logistics item 826,Logistics,11,19.61,215.71,15.1,0
+INV-100135,9/14/2025,Software Partners 23 Ltd,US,PO-58883,60,2,Software License item 243,Software License,6,812.16,4872.96,341.11,0
+INV-100135,9/14/2025,Software Partners 23 Ltd,US,PO-58883,60,3,Software License item 781,Software License,6,503.7,3022.2,211.55,0
+INV-100135,9/14/2025,Software Partners 23 Ltd,US,PO-58883,60,4,Marketing item 318,Marketing,1,1187.61,1187.61,83.13,0
+INV-100135,9/14/2025,Software Partners 23 Ltd,US,PO-58883,60,5,Software License item 362,Software License,7,1919.86,13439.02,940.73,0
+INV-100135,9/14/2025,Software Partners 23 Ltd,US,PO-58883,60,6,Travel item 927,Travel,1,232.61,232.61,16.28,0
+INV-100136,6/11/2025,Logistics Partners 13 Ltd,CA,PO-63885,45,1,Logistics item 420,Logistics,13,81.4,1058.2,137.57,0
+INV-100136,6/11/2025,Logistics Partners 13 Ltd,CA,PO-63885,45,2,Logistics item 302,Logistics,11,143.37,1577.07,205.02,0
+INV-100136,6/11/2025,Logistics Partners 13 Ltd,CA,PO-63885,45,3,Logistics item 523,Logistics,2,81.8,163.6,21.27,0
+INV-100136,6/11/2025,Logistics Partners 13 Ltd,CA,PO-63885,45,4,Logistics item 657,Logistics,20,63.32,1266.4,164.63,0
+INV-100136,6/11/2025,Logistics Partners 13 Ltd,CA,PO-63885,45,5,Logistics item 471,Logistics,10,78.4,784,101.92,0
+INV-100136,6/11/2025,Logistics Partners 13 Ltd,CA,PO-63885,45,6,Logistics item 639,Logistics,8,116.65,933.2,121.32,0
+INV-100136,6/11/2025,Logistics Partners 13 Ltd,CA,PO-63885,45,7,Logistics item 924,Logistics,10,52.76,527.6,68.59,0
+INV-100136,6/11/2025,Logistics Partners 13 Ltd,CA,PO-63885,45,8,Logistics item 609,Logistics,6,130.4,782.4,101.71,0
+INV-100137,8/16/2025,Software Partners 10 Ltd,US,PO-45961,15,1,Software License item 928,Software License,7,1211.9,8483.3,593.83,0
+INV-100137,8/16/2025,Software Partners 10 Ltd,US,PO-45961,15,2,Software License item 613,Software License,7,1099.37,7695.59,538.69,0
+INV-100137,8/16/2025,Software Partners 10 Ltd,US,PO-45961,15,3,Software License item 114,Software License,7,914.31,6400.17,448.01,0
+INV-100137,8/16/2025,Software Partners 10 Ltd,US,PO-45961,15,4,Software License item 399,Software License,4,524.89,2099.56,146.97,0
+INV-100137,8/16/2025,Software Partners 10 Ltd,US,PO-45961,15,5,Software License item 927,Software License,7,1809.16,12664.12,886.49,0
+INV-100137,8/16/2025,Software Partners 10 Ltd,US,PO-45961,15,6,IT Hardware item 943,IT Hardware,3,1713.96,5141.88,359.93,0
+INV-100138,6/23/2025,Logistics Partners 04 Ltd,US,PO-43251,15,1,Logistics item 510,Logistics,10,89.75,897.5,62.83,0
+INV-100138,6/23/2025,Logistics Partners 04 Ltd,US,PO-43251,15,2,Marketing item 875,Marketing,1,411.35,411.35,28.79,0
+INV-100138,6/23/2025,Logistics Partners 04 Ltd,US,PO-43251,15,3,Logistics item 109,Logistics,13,126.31,1642.03,114.94,0
+INV-100138,6/23/2025,Logistics Partners 04 Ltd,US,PO-43251,15,4,Logistics item 481,Logistics,16,130.28,2084.48,145.91,0
+INV-100138,6/23/2025,Logistics Partners 04 Ltd,US,PO-43251,15,5,Travel item 192,Travel,2,257.6,515.2,36.06,0
+INV-100139,9/7/2025,Facilities Partners 33 Ltd,IN,PO-65464,15,1,Facilities item 499,Facilities,3,509.09,1527.27,274.91,0
+INV-100139,9/7/2025,Facilities Partners 33 Ltd,IN,PO-65464,15,2,Facilities item 808,Facilities,3,205.69,617.07,111.07,0
+INV-100139,9/7/2025,Facilities Partners 33 Ltd,IN,PO-65464,15,3,Facilities item 670,Facilities,2,323.33,646.66,116.4,0
+INV-100140,7/18/2025,Logistics Partners 27 Ltd,US,PO-94208,30,1,Logistics item 599,Logistics,10,33.88,338.8,23.72,0
+INV-100141,2/17/2025,Facilities Partners 32 Ltd,US,PO-30616,45,1,Facilities item 243,Facilities,3,444.07,1332.21,93.25,0
+INV-100141,2/17/2025,Facilities Partners 32 Ltd,US,PO-30616,45,2,Facilities item 484,Facilities,2,438.97,877.94,61.46,0
+INV-100141,2/17/2025,Facilities Partners 32 Ltd,US,PO-30616,45,3,Facilities item 567,Facilities,3,209.6,628.8,44.02,0
+INV-100141,2/17/2025,Facilities Partners 32 Ltd,US,PO-30616,45,4,Facilities item 314,Facilities,6,104.49,626.94,43.89,0
+INV-100141,2/17/2025,Facilities Partners 32 Ltd,US,PO-30616,45,5,Facilities item 486,Facilities,1,171.05,171.05,11.97,0
+INV-100141,2/17/2025,Facilities Partners 32 Ltd,US,PO-30616,45,6,Facilities item 936,Facilities,3,428.25,1284.75,89.93,0
+INV-100141,2/17/2025,Facilities Partners 32 Ltd,US,PO-30616,45,7,Facilities item 192,Facilities,6,295.71,1774.26,124.2,0
+INV-100142,2/13/2025,Facilities Partners 30 Ltd,GB,PO-50726,15,1,Facilities item 748,Facilities,6,205.48,1232.88,246.58,0
+INV-100142,2/13/2025,Facilities Partners 30 Ltd,GB,PO-50726,15,2,Facilities item 929,Facilities,6,701.39,4208.34,841.67,0
+INV-100142,2/13/2025,Facilities Partners 30 Ltd,GB,PO-50726,15,3,Facilities item 521,Facilities,2,114.04,228.08,45.62,0
+INV-100142,2/13/2025,Facilities Partners 30 Ltd,GB,PO-50726,15,4,Facilities item 998,Facilities,2,636.38,1272.76,254.55,0
+INV-100142,2/13/2025,Facilities Partners 30 Ltd,GB,PO-50726,15,5,Facilities item 494,Facilities,1,90.16,90.16,18.03,0
+INV-100143,3/7/2025,Travel Partners 02 Ltd,US,,0,1,Travel item 620,Travel,1,193.06,193.06,13.51,0
+INV-100143,3/7/2025,Travel Partners 02 Ltd,US,,0,2,Travel item 597,Travel,1,1080.04,1080.04,75.6,0
+INV-100143,3/7/2025,Travel Partners 02 Ltd,US,,0,3,Travel item 386,Travel,1,1080.04,1080.04,75.6,1
+INV-100143,3/7/2025,Travel Partners 02 Ltd,US,,0,4,Travel item 539,Travel,2,187.46,374.92,26.24,0
+INV-100143,3/7/2025,Travel Partners 02 Ltd,US,,0,5,Travel item 544,Travel,4,238.55,954.2,66.79,0
+INV-100144,8/17/2025,Facilities Partners 38 Ltd,IN,PO-43882,15,1,Facilities item 442,Facilities,5,522.11,2610.55,469.9,0
+INV-100144,8/17/2025,Facilities Partners 38 Ltd,IN,PO-43882,15,2,Facilities item 925,Facilities,5,168.52,842.6,151.67,0
+INV-100144,8/17/2025,Facilities Partners 38 Ltd,IN,PO-43882,15,3,Facilities item 597,Facilities,4,501.17,2004.68,360.84,0
+INV-100144,8/17/2025,Facilities Partners 38 Ltd,IN,PO-43882,15,4,Facilities item 156,Facilities,5,513.44,2567.2,462.1,0
+INV-100144,8/17/2025,Facilities Partners 38 Ltd,IN,PO-43882,15,5,Facilities item 661,Facilities,8,187.6,1500.8,270.14,0
+INV-100145,4/5/2025,Software Partners 26 Ltd,US,PO-50298,60,1,Software License item 282,Software License,5,1257.01,6285.05,439.95,0
+INV-100145,4/5/2025,Software Partners 26 Ltd,US,PO-50298,60,2,Software License item 976,Software License,10,1131.72,11317.2,792.2,0
+INV-100145,4/5/2025,Software Partners 26 Ltd,US,PO-50298,60,3,Software License item 612,Software License,1,1351.75,1351.75,94.62,0
+INV-100145,4/5/2025,Software Partners 26 Ltd,US,PO-50298,60,4,Software License item 181,Software License,8,73.98,591.84,41.43,0
+INV-100145,4/5/2025,Software Partners 26 Ltd,US,PO-50298,60,5,Software License item 489,Software License,5,1507.77,7538.85,527.72,0
+INV-100145,4/5/2025,Software Partners 26 Ltd,US,PO-50298,60,6,Marketing item 716,Marketing,1,489.06,489.06,34.23,0
+INV-100145,4/5/2025,Software Partners 26 Ltd,US,PO-50298,60,7,Software License item 620,Software License,3,609.71,1829.13,128.04,0
+INV-100146,5/16/2025,Software Partners 10 Ltd,US,PO-10590,30,1,Software License item 972,Software License,4,1304.6,5218.4,365.29,0
+INV-100146,5/16/2025,Software Partners 10 Ltd,US,PO-10590,30,2,Software License item 358,Software License,2,2044.27,4088.54,286.2,0
+INV-100146,5/16/2025,Software Partners 10 Ltd,US,PO-10590,30,3,Software License item 652,Software License,3,1072.23,3216.69,225.17,0
+INV-100146,5/16/2025,Software Partners 10 Ltd,US,PO-10590,30,4,Software License item 212,Software License,5,2505.02,12525.1,876.76,0
+INV-100146,5/16/2025,Software Partners 10 Ltd,US,PO-10590,30,5,Software License item 844,Software License,7,3510.83,24575.81,1720.31,0
+INV-100146,5/16/2025,Software Partners 10 Ltd,US,PO-10590,30,6,Software License item 587,Software License,6,794.99,4769.94,333.9,0
+INV-100146,5/16/2025,Software Partners 10 Ltd,US,PO-10590,30,7,Software License item 237,Software License,3,367.12,1101.36,77.1,0
+INV-100147,2/2/2025,Software Partners 10 Ltd,US,PO-81375,30,1,Software License item 271,Software License,9,304.67,2742.03,191.94,0
+INV-100147,2/2/2025,Software Partners 10 Ltd,US,PO-81375,30,2,Travel item 140,Travel,4,505.03,2020.12,141.41,0
+INV-100147,2/2/2025,Software Partners 10 Ltd,US,PO-81375,30,3,Software License item 734,Software License,3,863.86,2591.58,181.41,0
+INV-100147,2/2/2025,Software Partners 10 Ltd,US,PO-81375,30,4,Consulting item 320,Consulting,32,180.4,5772.8,404.1,0
+INV-100147,2/2/2025,Software Partners 10 Ltd,US,PO-81375,30,5,Logistics item 679,Logistics,7,58.55,409.85,28.69,0
+INV-100147,2/2/2025,Software Partners 10 Ltd,US,PO-81375,30,6,Software License item 362,Software License,2,278.93,557.86,39.05,0
+INV-100147,2/2/2025,Software Partners 10 Ltd,US,PO-81375,30,7,Software License item 992,Software License,11,1640.47,18045.17,1263.16,0
+INV-100147,2/2/2025,Software Partners 10 Ltd,US,PO-81375,30,8,Software License item 537,Software License,3,223.71,671.13,46.98,0
+INV-100148,8/30/2025,Marketing Partners 07 Ltd,US,,15,1,Marketing item 844,Marketing,1,1153.81,1153.81,80.77,0
+INV-100148,8/30/2025,Marketing Partners 07 Ltd,US,,15,2,Marketing item 187,Marketing,1,741.66,741.66,51.92,0
+INV-100148,8/30/2025,Marketing Partners 07 Ltd,US,,15,3,Marketing item 927,Marketing,2,2693.84,5387.68,377.14,0
+INV-100148,8/30/2025,Marketing Partners 07 Ltd,US,,15,4,Marketing item 520,Marketing,1,394.02,394.02,27.58,0
+INV-100148,8/30/2025,Marketing Partners 07 Ltd,US,,15,5,IT Hardware item 831,IT Hardware,5,188.11,940.55,65.84,0
+INV-100149,4/5/2025,Marketing Partners 21 Ltd,US,PO-25423,15,1,Marketing item 970,Marketing,1,330.7,330.7,23.15,0
+INV-100149,4/5/2025,Marketing Partners 21 Ltd,US,PO-25423,15,2,Marketing item 919,Marketing,1,1036.81,1036.81,72.58,0
+INV-100149,4/5/2025,Marketing Partners 21 Ltd,US,PO-25423,15,3,Marketing item 757,Marketing,1,226.48,226.48,15.85,0
+INV-100149,4/5/2025,Marketing Partners 21 Ltd,US,PO-25423,15,4,Travel item 632,Travel,2,397.26,794.52,55.62,0
+INV-100149,4/5/2025,Marketing Partners 21 Ltd,US,PO-25423,15,5,Marketing item 431,Marketing,1,206.08,206.08,14.43,0
+INV-100149,4/5/2025,Marketing Partners 21 Ltd,US,PO-25423,15,6,Marketing item 388,Marketing,1,1315.83,1315.83,92.11,0
+INV-100150,5/16/2025,Marketing Partners 35 Ltd,DE,PO-20607,60,1,Marketing item 466,Marketing,1,850.77,850.77,161.65,0
+INV-100150,5/16/2025,Marketing Partners 35 Ltd,DE,PO-20607,60,2,Marketing item 243,Marketing,1,581.38,581.38,110.46,0
+INV-100150,5/16/2025,Marketing Partners 35 Ltd,DE,PO-20607,60,3,Marketing item 662,Marketing,1,1046.61,1046.61,198.86,0
+INV-100150,5/16/2025,Marketing Partners 35 Ltd,DE,PO-20607,60,4,Marketing item 655,Marketing,1,470.29,470.29,89.36,0
+INV-100150,5/16/2025,Marketing Partners 35 Ltd,DE,PO-20607,60,5,Marketing item 880,Marketing,2,985.01,1970.02,374.3,0
+INV-100150,5/16/2025,Marketing Partners 35 Ltd,DE,PO-20607,60,6,Marketing item 275,Marketing,1,319.96,319.96,60.79,0
+INV-100150,5/16/2025,Marketing Partners 35 Ltd,DE,PO-20607,60,7,Marketing item 915,Marketing,1,490.26,490.26,93.15,0
+INV-100151,7/25/2025,Logistics Partners 04 Ltd,US,PO-10217,30,1,Logistics item 270,Logistics,11,187.5,2062.5,144.38,0
+INV-100151,7/25/2025,Logistics Partners 04 Ltd,US,PO-10217,30,2,Logistics item 823,Logistics,7,104.28,729.96,51.1,0
+INV-100151,7/25/2025,Logistics Partners 04 Ltd,US,PO-10217,30,3,Logistics item 462,Logistics,9,127.15,1144.35,80.1,0
+INV-100151,7/25/2025,Logistics Partners 04 Ltd,US,PO-10217,30,4,Logistics item 138,Logistics,8,150.78,1206.24,84.44,0
+INV-100151,7/25/2025,Logistics Partners 04 Ltd,US,PO-10217,30,5,Logistics item 761,Logistics,7,124.42,870.94,60.97,0
+INV-100151,7/25/2025,Logistics Partners 04 Ltd,US,PO-10217,30,6,Logistics item 315,Logistics,9,74.81,673.29,47.13,0
+INV-100151,7/25/2025,Logistics Partners 04 Ltd,US,PO-10217,30,7,Logistics item 472,Logistics,9,104.14,937.26,65.61,0
+INV-100152,4/27/2025,Logistics Partners 04 Ltd,US,PO-11626,30,1,Logistics item 773,Logistics,9,154.25,1388.25,97.18,0
+INV-100152,4/27/2025,Logistics Partners 04 Ltd,US,PO-11626,30,2,Logistics item 375,Logistics,12,88.69,1064.28,74.5,0
+INV-100152,4/27/2025,Logistics Partners 04 Ltd,US,PO-11626,30,3,Logistics item 997,Logistics,12,146.71,1760.52,123.24,0
+INV-100152,4/27/2025,Logistics Partners 04 Ltd,US,PO-11626,30,4,Logistics item 483,Logistics,7,84.6,592.2,41.45,0
+INV-100152,4/27/2025,Logistics Partners 04 Ltd,US,PO-11626,30,5,Consulting item 612,Consulting,41,185.59,7609.19,532.64,0
+INV-100152,4/27/2025,Logistics Partners 04 Ltd,US,PO-11626,30,6,Logistics item 547,Logistics,8,36.64,293.12,20.52,0
+INV-100152,4/27/2025,Logistics Partners 04 Ltd,US,PO-11626,30,7,Logistics item 904,Logistics,10,201.77,2017.7,141.24,0
+INV-100152,4/27/2025,Logistics Partners 04 Ltd,US,PO-11626,30,8,Logistics item 461,Logistics,10,23.05,230.5,16.14,0
+INV-100153,10/11/2025,Marketing Partners 12 Ltd,DE,PO-97592,60,1,Marketing item 965,Marketing,1,229.76,229.76,43.65,0
+INV-100153,10/11/2025,Marketing Partners 12 Ltd,DE,PO-97592,60,2,Marketing item 967,Marketing,1,1253.71,1253.71,238.2,0
+INV-100153,10/11/2025,Marketing Partners 12 Ltd,DE,PO-97592,60,3,Marketing item 717,Marketing,2,684.05,1368.1,259.94,0
+INV-100153,10/11/2025,Marketing Partners 12 Ltd,DE,PO-97592,60,4,Marketing item 479,Marketing,1,3693.92,3693.92,701.84,0
+INV-100153,10/11/2025,Marketing Partners 12 Ltd,DE,PO-97592,60,5,Software License item 205,Software License,6,403.09,2418.54,459.52,0
+INV-100153,10/11/2025,Marketing Partners 12 Ltd,DE,PO-97592,60,6,Marketing item 102,Marketing,1,563.35,563.35,107.04,0
+INV-100154,5/15/2025,Marketing Partners 35 Ltd,DE,PO-24476,30,1,Logistics item 229,Logistics,11,73.46,808.06,153.53,0
+INV-100154,5/15/2025,Marketing Partners 35 Ltd,DE,PO-24476,30,2,Marketing item 580,Marketing,1,463.83,463.83,88.13,0
+INV-100155,8/29/2025,Software Partners 24 Ltd,US,PO-28254,60,1,Software License item 288,Software License,6,1240.18,7441.08,520.88,0
+INV-100155,8/29/2025,Software Partners 24 Ltd,US,PO-28254,60,2,Software License item 694,Software License,3,363.25,1089.75,76.28,0
+INV-100155,8/29/2025,Software Partners 24 Ltd,US,PO-28254,60,3,Software License item 343,Software License,5,3415.77,17078.85,1195.52,0
+INV-100155,8/29/2025,Software Partners 24 Ltd,US,PO-28254,60,4,Software License item 617,Software License,4,889.23,3556.92,248.98,0
+INV-100155,8/29/2025,Software Partners 24 Ltd,US,PO-28254,60,5,Software License item 177,Software License,4,3099.49,12397.96,867.86,0
+INV-100155,8/29/2025,Software Partners 24 Ltd,US,PO-28254,60,6,Software License item 628,Software License,4,978.35,3913.4,273.94,0
+INV-100156,10/11/2025,Facilities Partners 31 Ltd,CA,PO-39426,30,1,Facilities item 991,Facilities,5,86.22,431.1,56.04,0
+INV-100156,10/11/2025,Facilities Partners 31 Ltd,CA,PO-39426,30,2,Facilities item 756,Facilities,4,171.58,686.32,89.22,0
+INV-100156,10/11/2025,Facilities Partners 31 Ltd,CA,PO-39426,30,3,Facilities item 602,Facilities,4,1105.51,4422.04,574.87,0
+INV-100156,10/11/2025,Facilities Partners 31 Ltd,CA,PO-39426,30,4,Facilities item 400,Facilities,3,383.83,1151.49,149.69,0
+INV-100156,10/11/2025,Facilities Partners 31 Ltd,CA,PO-39426,30,5,Facilities item 780,Facilities,1,143.45,143.45,18.65,0
+INV-100156,10/11/2025,Facilities Partners 31 Ltd,CA,PO-39426,30,6,Facilities item 776,Facilities,3,267.69,803.07,104.4,0
+INV-100157,8/9/2025,Office Partners 09 Ltd,DE,PO-99484,45,1,Office Supplies item 790,Office Supplies,20,56.87,1137.4,216.11,0
+INV-100157,8/9/2025,Office Partners 09 Ltd,DE,PO-99484,45,2,Office Supplies item 122,Office Supplies,23,7.47,171.81,32.64,0
+INV-100157,8/9/2025,Office Partners 09 Ltd,DE,PO-99484,45,3,Office Supplies item 319,Office Supplies,18,25.74,463.32,88.03,0
+INV-100157,8/9/2025,Office Partners 09 Ltd,DE,PO-99484,45,4,Office Supplies item 589,Office Supplies,21,26.88,564.48,107.25,0
+INV-100157,8/9/2025,Office Partners 09 Ltd,DE,PO-99484,45,5,Office Supplies item 217,Office Supplies,17,15.96,271.32,51.55,0
+INV-100157,8/9/2025,Office Partners 09 Ltd,DE,PO-99484,45,6,Office Supplies item 311,Office Supplies,16,39.88,638.08,121.24,0
+INV-100157,8/9/2025,Office Partners 09 Ltd,DE,PO-99484,45,7,Office Supplies item 905,Office Supplies,20,24.37,487.4,92.61,0
+INV-100158,10/14/2025,Office Partners 19 Ltd,DE,PO-39848,60,1,Office Supplies item 117,Office Supplies,22,14.08,309.76,58.85,0
+INV-100158,10/14/2025,Office Partners 19 Ltd,DE,PO-39848,60,2,Office Supplies item 659,Office Supplies,14,50.51,707.14,134.36,0
+INV-100158,10/14/2025,Office Partners 19 Ltd,DE,PO-39848,60,3,Office Supplies item 444,Office Supplies,23,15.26,350.98,66.69,0
+INV-100158,10/14/2025,Office Partners 19 Ltd,DE,PO-39848,60,4,Office Supplies item 420,Office Supplies,23,29.18,671.14,127.52,0
+INV-100158,10/14/2025,Office Partners 19 Ltd,DE,PO-39848,60,5,Office Supplies item 280,Office Supplies,23,19.87,457.01,86.83,0
+INV-100159,8/19/2025,Marketing Partners 16 Ltd,CA,PO-98284,30,1,Marketing item 592,Marketing,1,3536.82,3536.82,459.79,0
+INV-100160,4/25/2025,Marketing Partners 35 Ltd,DE,PO-22810,45,1,Software License item 901,Software License,4,3348.62,13394.48,2544.95,0
+INV-100160,4/25/2025,Marketing Partners 35 Ltd,DE,PO-22810,45,2,Marketing item 659,Marketing,2,1774.29,3548.58,674.23,0
+INV-100160,4/25/2025,Marketing Partners 35 Ltd,DE,PO-22810,45,3,Marketing item 107,Marketing,1,250.52,250.52,47.6,0
+INV-100160,4/25/2025,Marketing Partners 35 Ltd,DE,PO-22810,45,4,Marketing item 310,Marketing,1,923.59,923.59,175.48,0
+INV-100161,3/26/2025,Logistics Partners 01 Ltd,DE,PO-87578,30,1,Logistics item 747,Logistics,11,64.48,709.28,134.76,0
+INV-100161,3/26/2025,Logistics Partners 01 Ltd,DE,PO-87578,30,2,Travel item 795,Travel,1,394.13,394.13,74.88,0
+INV-100161,3/26/2025,Logistics Partners 01 Ltd,DE,PO-87578,30,3,Facilities item 878,Facilities,1,253.58,253.58,48.18,0
+INV-100161,3/26/2025,Logistics Partners 01 Ltd,DE,PO-87578,30,4,Logistics item 162,Logistics,11,108.47,1193.17,226.7,0
+INV-100161,3/26/2025,Logistics Partners 01 Ltd,DE,PO-87578,30,5,Logistics item 711,Logistics,13,65.68,853.84,162.23,0
+INV-100161,3/26/2025,Logistics Partners 01 Ltd,DE,PO-87578,30,6,Logistics item 423,Logistics,13,55.26,718.38,136.49,0
+INV-100161,3/26/2025,Logistics Partners 01 Ltd,DE,PO-87578,30,7,Logistics item 202,Logistics,11,70.24,772.64,146.8,0
+INV-100161,3/26/2025,Logistics Partners 01 Ltd,DE,PO-87578,30,8,Logistics item 494,Logistics,10,94.91,949.1,180.33,0
+INV-100162,3/13/2025,Facilities Partners 38 Ltd,IN,PO-25791,30,1,Facilities item 701,Facilities,3,137.61,412.83,74.31,0
+INV-100163,3/16/2025,Marketing Partners 12 Ltd,DE,PO-95416,15,1,Marketing item 991,Marketing,2,1595.14,3190.28,606.15,0
+INV-100164,7/13/2025,Marketing Partners 16 Ltd,CA,PO-91381,45,1,Consulting item 125,Consulting,39,243.45,9494.55,1234.29,0
+INV-100165,3/28/2025,Software Partners 10 Ltd,US,PO-12088,30,1,Software License item 696,Software License,8,1882.61,15060.88,1054.26,0
+INV-100165,3/28/2025,Software Partners 10 Ltd,US,PO-12088,30,2,Software License item 317,Software License,12,959.83,11517.96,806.26,0
+INV-100165,3/28/2025,Software Partners 10 Ltd,US,PO-12088,30,3,Software License item 854,Software License,7,2537.48,17762.36,1243.37,0
+INV-100165,3/28/2025,Software Partners 10 Ltd,US,PO-12088,30,4,Software License item 784,Software License,8,2081.25,16650,1165.5,0
+INV-100165,3/28/2025,Software Partners 10 Ltd,US,PO-12088,30,5,Software License item 347,Software License,5,916.05,4580.25,320.62,0
+INV-100165,3/28/2025,Software Partners 10 Ltd,US,PO-12088,30,6,Software License item 910,Software License,6,561.65,3369.9,235.89,0
+INV-100165,3/28/2025,Software Partners 10 Ltd,US,PO-12088,30,7,Software License item 210,Software License,5,1225.48,6127.4,428.92,0
+INV-100166,1/18/2025,Global Solutions Group 7,CY,,7,1,Consulting item 356,Consulting,46,132.32,6086.72,0,0
+INV-100166,1/18/2025,Global Solutions Group 7,CY,,7,2,Consulting item 831,Consulting,44,707.32,31122.08,0,1
+INV-100166,1/18/2025,Global Solutions Group 7,CY,,7,3,Consulting item 593,Consulting,44,707.32,31122.08,0,1
+INV-100167,6/13/2025,Logistics Partners 34 Ltd,US,,30,1,Logistics item 294,Logistics,10,308.64,3086.4,216.05,0
+INV-100167,6/13/2025,Logistics Partners 34 Ltd,US,,30,2,Logistics item 249,Logistics,9,77.32,695.88,48.71,0
+INV-100168,10/21/2025,Marketing Partners 18 Ltd,GB,PO-69378,45,1,Marketing item 795,Marketing,1,934.67,934.67,186.93,0
+INV-100168,10/21/2025,Marketing Partners 18 Ltd,GB,PO-69378,45,2,Logistics item 229,Logistics,10,340.97,3409.7,681.94,0
+INV-100168,10/21/2025,Marketing Partners 18 Ltd,GB,PO-69378,45,3,Marketing item 290,Marketing,1,447.81,447.81,89.56,0
+INV-100168,10/21/2025,Marketing Partners 18 Ltd,GB,PO-69378,45,4,Marketing item 387,Marketing,1,1246.06,1246.06,249.21,0
+INV-100169,7/18/2025,Marketing Partners 06 Ltd,GB,PO-30273,15,1,Marketing item 467,Marketing,1,638.41,638.41,127.68,0
+INV-100169,7/18/2025,Marketing Partners 06 Ltd,GB,PO-30273,15,2,Marketing item 737,Marketing,2,601.8,1203.6,240.72,0
+INV-100169,7/18/2025,Marketing Partners 06 Ltd,GB,PO-30273,15,3,Marketing item 945,Marketing,1,1982.29,1982.29,396.46,0
+INV-100169,7/18/2025,Marketing Partners 06 Ltd,GB,PO-30273,15,4,Logistics item 652,Logistics,12,70.97,851.64,170.33,0
+INV-100169,7/18/2025,Marketing Partners 06 Ltd,GB,PO-30273,15,5,IT Hardware item 681,IT Hardware,2,357.82,715.64,143.13,0
+INV-100169,7/18/2025,Marketing Partners 06 Ltd,GB,PO-30273,15,6,Facilities item 444,Facilities,2,305.71,611.42,122.28,0
+INV-100170,2/13/2025,Travel Partners 03 Ltd,IN,PO-65021,45,1,Travel item 606,Travel,5,580.21,2901.05,522.19,0
+INV-100171,1/4/2025,Marketing Partners 18 Ltd,GB,PO-47274,45,1,Marketing item 283,Marketing,1,2332.4,2332.4,466.48,0
+INV-100171,1/4/2025,Marketing Partners 18 Ltd,GB,PO-47274,45,2,Software License item 319,Software License,7,1221.89,8553.23,1710.65,0
+INV-100171,1/4/2025,Marketing Partners 18 Ltd,GB,PO-47274,45,3,Marketing item 788,Marketing,2,618.69,1237.38,247.48,0
+INV-100171,1/4/2025,Marketing Partners 18 Ltd,GB,PO-47274,45,4,Marketing item 678,Marketing,1,379.48,379.48,75.9,0
+INV-100172,2/27/2025,Software Partners 26 Ltd,US,PO-95608,45,1,Software License item 225,Software License,7,490.97,3436.79,240.58,0
+INV-100173,6/21/2025,IT Partners 08 Ltd,US,PO-72819,30,1,IT Hardware item 554,IT Hardware,2,875.47,1750.94,122.57,0
+INV-100173,6/21/2025,IT Partners 08 Ltd,US,PO-72819,30,2,IT Hardware item 737,IT Hardware,1,202.1,202.1,14.15,0
+INV-100174,1/18/2025,Facilities Partners 38 Ltd,IN,,0,1,Facilities item 881,Facilities,4,115.75,463,83.34,1
+INV-100174,1/18/2025,Facilities Partners 38 Ltd,IN,,0,2,Facilities item 591,Facilities,1,5000,5000,900,1
+INV-100175,6/2/2025,Marketing Partners 36 Ltd,US,PO-96743,60,1,Marketing item 104,Marketing,1,985.62,985.62,68.99,0
+INV-100175,6/2/2025,Marketing Partners 36 Ltd,US,PO-96743,60,2,Marketing item 852,Marketing,1,396.94,396.94,27.79,0
+INV-100175,6/2/2025,Marketing Partners 36 Ltd,US,PO-96743,60,3,Marketing item 271,Marketing,1,741.62,741.62,51.91,0
+INV-100175,6/2/2025,Marketing Partners 36 Ltd,US,PO-96743,60,4,Marketing item 777,Marketing,2,68.5,137,9.59,0
+INV-100175,6/2/2025,Marketing Partners 36 Ltd,US,PO-96743,60,5,Logistics item 282,Logistics,15,44.53,667.95,46.76,0
+INV-100175,6/2/2025,Marketing Partners 36 Ltd,US,PO-96743,60,6,Marketing item 978,Marketing,1,193.59,193.59,13.55,0
+INV-100176,7/10/2025,Travel Partners 25 Ltd,CA,PO-20529,45,1,Travel item 660,Travel,2,271.26,542.52,70.53,0
+INV-100176,7/10/2025,Travel Partners 25 Ltd,CA,PO-20529,45,2,Travel item 454,Travel,2,365.03,730.06,94.91,0
+INV-100176,7/10/2025,Travel Partners 25 Ltd,CA,PO-20529,45,3,Travel item 654,Travel,1,323.37,323.37,42.04,0
+INV-100176,7/10/2025,Travel Partners 25 Ltd,CA,PO-20529,45,4,Travel item 612,Travel,2,175.63,351.26,45.66,0
+INV-100177,10/24/2025,Facilities Partners 33 Ltd,IN,PO-42898,15,1,Facilities item 994,Facilities,4,411.86,1647.44,296.54,0
+INV-100178,10/4/2025,Software Partners 11 Ltd,US,PO-42199,60,1,Software License item 921,Software License,8,232.63,1861.04,130.27,0
+INV-100178,10/4/2025,Software Partners 11 Ltd,US,PO-42199,60,2,Logistics item 610,Logistics,11,34.05,374.55,26.22,0
+INV-100178,10/4/2025,Software Partners 11 Ltd,US,PO-42199,60,3,Software License item 952,Software License,5,1956.02,9780.1,684.61,0
+INV-100178,10/4/2025,Software Partners 11 Ltd,US,PO-42199,60,4,Software License item 468,Software License,6,523.09,3138.54,219.7,0
+INV-100178,10/4/2025,Software Partners 11 Ltd,US,PO-42199,60,5,Logistics item 790,Logistics,8,61.82,494.56,34.62,0
+INV-100178,10/4/2025,Software Partners 11 Ltd,US,PO-42199,60,6,Software License item 107,Software License,1,457.97,457.97,32.06,0
+INV-100178,10/4/2025,Software Partners 11 Ltd,US,PO-42199,60,7,Software License item 598,Software License,6,603.81,3622.86,253.6,0
+INV-100179,5/25/2025,Facilities Partners 05 Ltd,CA,PO-82391,60,1,Travel item 205,Travel,2,262.58,525.16,68.27,0
+INV-100179,5/25/2025,Facilities Partners 05 Ltd,CA,PO-82391,60,2,Facilities item 134,Facilities,8,51.08,408.64,53.12,0
+INV-100179,5/25/2025,Facilities Partners 05 Ltd,CA,PO-82391,60,3,Facilities item 880,Facilities,6,251.81,1510.86,196.41,0
+INV-100179,5/25/2025,Facilities Partners 05 Ltd,CA,PO-82391,60,4,Facilities item 651,Facilities,5,397.18,1985.9,258.17,0
+INV-100179,5/25/2025,Facilities Partners 05 Ltd,CA,PO-82391,60,5,Facilities item 638,Facilities,5,69.27,346.35,45.03,0
+INV-100179,5/25/2025,Facilities Partners 05 Ltd,CA,PO-82391,60,6,Facilities item 163,Facilities,3,128.64,385.92,50.17,0
+INV-100179,5/25/2025,Facilities Partners 05 Ltd,CA,PO-82391,60,7,Facilities item 127,Facilities,5,154.47,772.35,100.41,0
+INV-100179,5/25/2025,Facilities Partners 05 Ltd,CA,PO-82391,60,8,Facilities item 976,Facilities,3,1185.23,3555.69,462.24,0
+INV-100180,6/5/2025,Software Partners 22 Ltd,DE,PO-60228,45,1,Software License item 275,Software License,9,826.55,7438.95,1413.4,0
+INV-100180,6/5/2025,Software Partners 22 Ltd,DE,PO-60228,45,2,Software License item 910,Software License,3,693.92,2081.76,395.53,0
+INV-100180,6/5/2025,Software Partners 22 Ltd,DE,PO-60228,45,3,Software License item 722,Software License,5,9772.99,48864.95,9284.34,0
+INV-100180,6/5/2025,Software Partners 22 Ltd,DE,PO-60228,45,4,Software License item 595,Software License,12,677.6,8131.2,1544.93,0
+INV-100181,5/24/2025,Software Partners 39 Ltd,GB,PO-94537,15,1,Software License item 452,Software License,6,405.01,2430.06,486.01,0
+INV-100181,5/24/2025,Software Partners 39 Ltd,GB,PO-94537,15,2,Software License item 904,Software License,5,1648.98,8244.9,1648.98,0
+INV-100181,5/24/2025,Software Partners 39 Ltd,GB,PO-94537,15,3,Facilities item 108,Facilities,5,111.24,556.2,111.24,0
+INV-100181,5/24/2025,Software Partners 39 Ltd,GB,PO-94537,15,4,Software License item 900,Software License,7,2420.14,16940.98,3388.2,0
+INV-100181,5/24/2025,Software Partners 39 Ltd,GB,PO-94537,15,5,Facilities item 506,Facilities,8,209.64,1677.12,335.42,0
+INV-100182,3/17/2025,Software Partners 26 Ltd,US,PO-86902,45,1,Software License item 281,Software License,5,512.7,2563.5,179.45,0
+INV-100182,3/17/2025,Software Partners 26 Ltd,US,PO-86902,45,2,Software License item 889,Software License,9,1685.66,15170.94,1061.97,0
+INV-100182,3/17/2025,Software Partners 26 Ltd,US,PO-86902,45,3,Software License item 144,Software License,5,824.31,4121.55,288.51,0
+INV-100182,3/17/2025,Software Partners 26 Ltd,US,PO-86902,45,4,Marketing item 157,Marketing,1,216.21,216.21,15.13,0
+INV-100182,3/17/2025,Software Partners 26 Ltd,US,PO-86902,45,5,Software License item 355,Software License,5,1272.52,6362.6,445.38,0
+INV-100182,3/17/2025,Software Partners 26 Ltd,US,PO-86902,45,6,Software License item 288,Software License,5,596.53,2982.65,208.79,0
+INV-100182,3/17/2025,Software Partners 26 Ltd,US,PO-86902,45,7,Software License item 122,Software License,8,163.08,1304.64,91.32,0
+INV-100182,3/17/2025,Software Partners 26 Ltd,US,PO-86902,45,8,Software License item 711,Software License,8,759.04,6072.32,425.06,0
+INV-100183,6/29/2025,Marketing Partners 07 Ltd,US,PO-92951,15,1,Marketing item 538,Marketing,1,839.76,839.76,58.78,0
+INV-100183,6/29/2025,Marketing Partners 07 Ltd,US,PO-92951,15,2,Marketing item 651,Marketing,3,820.12,2460.36,172.23,0
+INV-100183,6/29/2025,Marketing Partners 07 Ltd,US,PO-92951,15,3,Marketing item 905,Marketing,4,336.65,1346.6,94.26,0
+INV-100184,6/26/2025,Marketing Partners 18 Ltd,GB,PO-36576,30,1,Marketing item 487,Marketing,1,972.85,972.85,194.57,0
+INV-100184,6/26/2025,Marketing Partners 18 Ltd,GB,PO-36576,30,2,Marketing item 780,Marketing,1,340.52,340.52,68.1,0
+INV-100184,6/26/2025,Marketing Partners 18 Ltd,GB,PO-36576,30,3,Marketing item 216,Marketing,1,542.6,542.6,108.52,0
+INV-100185,8/25/2025,Travel Partners 03 Ltd,IN,PO-60026,60,1,Travel item 722,Travel,1,469.24,469.24,84.46,0
+INV-100185,8/25/2025,Travel Partners 03 Ltd,IN,PO-60026,60,2,Travel item 648,Travel,2,430.32,860.64,154.92,0
+INV-100185,8/25/2025,Travel Partners 03 Ltd,IN,PO-60026,60,3,Travel item 660,Travel,2,152.76,305.52,54.99,0
+INV-100185,8/25/2025,Travel Partners 03 Ltd,IN,PO-60026,60,4,Travel item 692,Travel,2,314.19,628.38,113.11,0
+INV-100185,8/25/2025,Travel Partners 03 Ltd,IN,PO-60026,60,5,Logistics item 640,Logistics,13,96.13,1249.69,224.94,0
+INV-100186,10/29/2025,Software Partners 11 Ltd,US,PO-79699,45,1,Software License item 674,Software License,10,2583,25830,1808.1,0
+INV-100187,2/25/2025,Logistics Partners 27 Ltd,US,PO-48089,15,1,Logistics item 648,Logistics,6,77.92,467.52,32.73,0
+INV-100187,2/25/2025,Logistics Partners 27 Ltd,US,PO-48089,15,2,Logistics item 323,Logistics,10,40.6,406,28.42,0
+INV-100188,2/8/2025,Software Partners 10 Ltd,US,PO-77310,60,1,Software License item 938,Software License,8,1836.4,14691.2,1028.38,0
+INV-100188,2/8/2025,Software Partners 10 Ltd,US,PO-77310,60,2,Software License item 448,Software License,14,2218.46,31058.44,2174.09,0
+INV-100188,2/8/2025,Software Partners 10 Ltd,US,PO-77310,60,3,Software License item 717,Software License,4,786.13,3144.52,220.12,0
+INV-100188,2/8/2025,Software Partners 10 Ltd,US,PO-77310,60,4,Office Supplies item 132,Office Supplies,23,73.42,1688.66,118.21,0
+INV-100188,2/8/2025,Software Partners 10 Ltd,US,PO-77310,60,5,Software License item 685,Software License,6,382.66,2295.96,160.72,0
+INV-100188,2/8/2025,Software Partners 10 Ltd,US,PO-77310,60,6,Software License item 568,Software License,5,1049.68,5248.4,367.39,0
+INV-100188,2/8/2025,Software Partners 10 Ltd,US,PO-77310,60,7,Office Supplies item 389,Office Supplies,19,18.22,346.18,24.23,0
+INV-100189,9/14/2025,Facilities Partners 32 Ltd,US,PO-16266,15,1,Facilities item 933,Facilities,2,153.19,306.38,21.45,0
+INV-100189,9/14/2025,Facilities Partners 32 Ltd,US,PO-16266,15,2,Facilities item 358,Facilities,8,151.49,1211.92,84.83,0
+INV-100189,9/14/2025,Facilities Partners 32 Ltd,US,PO-16266,15,3,Logistics item 670,Logistics,5,39.37,196.85,13.78,0
+INV-100189,9/14/2025,Facilities Partners 32 Ltd,US,PO-16266,15,4,Facilities item 436,Facilities,2,432.97,865.94,60.62,0
+INV-100189,9/14/2025,Facilities Partners 32 Ltd,US,PO-16266,15,5,Facilities item 229,Facilities,5,370.31,1851.55,129.61,0
+INV-100190,6/18/2025,Global Solutions Group 7,CY,,30,1,Facilities item 536,Facilities,2,90.3,180.6,0,0
+INV-100190,6/18/2025,Global Solutions Group 7,CY,,30,2,Consulting item 386,Consulting,37,112.03,4145.11,0,0
+INV-100190,6/18/2025,Global Solutions Group 7,CY,,30,3,Consulting item 546,Consulting,37,112.03,4145.11,0,1
+INV-100190,6/18/2025,Global Solutions Group 7,CY,,30,4,Consulting item 875,Consulting,208,163.14,33933.12,0,1
+INV-100190,6/18/2025,Global Solutions Group 7,CY,,30,5,Consulting item 988,Consulting,1,4872.64,4872.64,0,1
+INV-100191,8/17/2025,Logistics Partners 04 Ltd,US,PO-63076,60,1,Logistics item 653,Logistics,9,100.53,904.77,63.33,0
+INV-100191,8/17/2025,Logistics Partners 04 Ltd,US,PO-63076,60,2,Logistics item 213,Logistics,15,201.77,3026.55,211.86,0
+INV-100191,8/17/2025,Logistics Partners 04 Ltd,US,PO-63076,60,3,Logistics item 767,Logistics,10,59.2,592,41.44,0
+INV-100191,8/17/2025,Logistics Partners 04 Ltd,US,PO-63076,60,4,Logistics item 732,Logistics,8,46.99,375.92,26.31,0
+INV-100191,8/17/2025,Logistics Partners 04 Ltd,US,PO-63076,60,5,Logistics item 903,Logistics,12,65.44,785.28,54.97,0
+INV-100192,7/3/2025,Office Partners 19 Ltd,DE,PO-27058,30,1,Office Supplies item 700,Office Supplies,26,19.76,513.76,97.61,0
+INV-100192,7/3/2025,Office Partners 19 Ltd,DE,PO-27058,30,2,Office Supplies item 626,Office Supplies,22,11,242,45.98,0
+INV-100192,7/3/2025,Office Partners 19 Ltd,DE,PO-27058,30,3,Office Supplies item 872,Office Supplies,25,21.05,526.25,99.99,0
+INV-100192,7/3/2025,Office Partners 19 Ltd,DE,PO-27058,30,4,Office Supplies item 923,Office Supplies,12,9.61,115.32,21.91,0
+INV-100193,9/4/2025,Software Partners 23 Ltd,US,PO-34317,15,1,Software License item 105,Software License,10,903.71,9037.1,632.6,0
+INV-100193,9/4/2025,Software Partners 23 Ltd,US,PO-34317,15,2,Software License item 211,Software License,4,551.19,2204.76,154.33,0
+INV-100193,9/4/2025,Software Partners 23 Ltd,US,PO-34317,15,3,Software License item 408,Software License,7,426.53,2985.71,209,0
+INV-100194,9/26/2025,Software Partners 39 Ltd,GB,PO-85420,60,1,Software License item 224,Software License,3,908.05,2724.15,544.83,0
+INV-100194,9/26/2025,Software Partners 39 Ltd,GB,PO-85420,60,2,Software License item 352,Software License,2,2070.68,4141.36,828.27,0
+INV-100194,9/26/2025,Software Partners 39 Ltd,GB,PO-85420,60,3,Software License item 304,Software License,5,1816.64,9083.2,1816.64,0
+INV-100194,9/26/2025,Software Partners 39 Ltd,GB,PO-85420,60,4,Software License item 431,Software License,1,490.34,490.34,98.07,0
+INV-100194,9/26/2025,Software Partners 39 Ltd,GB,PO-85420,60,5,Software License item 379,Software License,6,2675.48,16052.88,3210.58,0
+INV-100194,9/26/2025,Software Partners 39 Ltd,GB,PO-85420,60,6,Software License item 119,Software License,6,552.64,3315.84,663.17,0
+INV-100195,3/6/2025,Office Partners 14 Ltd,DE,PO-93367,60,1,Office Supplies item 355,Office Supplies,17,11.9,202.3,38.44,0
+INV-100195,3/6/2025,Office Partners 14 Ltd,DE,PO-93367,60,2,Office Supplies item 306,Office Supplies,16,41.67,666.72,126.68,0
+INV-100195,3/6/2025,Office Partners 14 Ltd,DE,PO-93367,60,3,Office Supplies item 181,Office Supplies,23,10.23,235.29,44.71,0
+INV-100195,3/6/2025,Office Partners 14 Ltd,DE,PO-93367,60,4,Facilities item 585,Facilities,5,100.66,503.3,95.63,0
+INV-100196,5/9/2025,Office Partners 19 Ltd,DE,PO-19279,45,1,Office Supplies item 209,Office Supplies,15,32.32,484.8,92.11,0
+INV-100196,5/9/2025,Office Partners 19 Ltd,DE,PO-19279,45,2,Office Supplies item 308,Office Supplies,15,33.15,497.25,94.48,0
+INV-100196,5/9/2025,Office Partners 19 Ltd,DE,PO-19279,45,3,Office Supplies item 336,Office Supplies,21,9.68,203.28,38.62,0
+INV-100196,5/9/2025,Office Partners 19 Ltd,DE,PO-19279,45,4,Office Supplies item 661,Office Supplies,24,38.12,914.88,173.83,0
+INV-100196,5/9/2025,Office Partners 19 Ltd,DE,PO-19279,45,5,Office Supplies item 649,Office Supplies,17,29.09,494.53,93.96,0
+INV-100196,5/9/2025,Office Partners 19 Ltd,DE,PO-19279,45,6,Office Supplies item 202,Office Supplies,20,21.61,432.2,82.12,0
+INV-100196,5/9/2025,Office Partners 19 Ltd,DE,PO-19279,45,7,Office Supplies item 466,Office Supplies,23,12.32,283.36,53.84,0
+INV-100197,6/9/2025,Consulting Partners 20 Ltd,DE,PO-83701,30,1,Consulting item 290,Consulting,41,266.21,10914.61,2073.78,0
+INV-100197,6/9/2025,Consulting Partners 20 Ltd,DE,PO-83701,30,2,Consulting item 698,Consulting,33,101.16,3338.28,634.27,0
+INV-100197,6/9/2025,Consulting Partners 20 Ltd,DE,PO-83701,30,3,Consulting item 220,Consulting,44,125.98,5543.12,1053.19,0
+INV-100197,6/9/2025,Consulting Partners 20 Ltd,DE,PO-83701,30,4,Consulting item 991,Consulting,46,174.32,8018.72,1523.56,0
+INV-100197,6/9/2025,Consulting Partners 20 Ltd,DE,PO-83701,30,5,Consulting item 764,Consulting,28,103.6,2900.8,551.15,0
+INV-100197,6/9/2025,Consulting Partners 20 Ltd,DE,PO-83701,30,6,Consulting item 102,Consulting,44,53.25,2343,445.17,0
+INV-100197,6/9/2025,Consulting Partners 20 Ltd,DE,PO-83701,30,7,Consulting item 284,Consulting,54,199.12,10752.48,2042.97,0
+INV-100197,6/9/2025,Consulting Partners 20 Ltd,DE,PO-83701,30,8,Consulting item 160,Consulting,41,109.41,4485.81,852.3,0
+INV-100198,9/6/2025,Marketing Partners 35 Ltd,DE,PO-42927,7,1,IT Hardware item 425,IT Hardware,2,329.66,659.32,125.27,0
+INV-100198,9/6/2025,Marketing Partners 35 Ltd,DE,PO-42927,7,2,Marketing item 235,Marketing,1,6345.64,6345.64,1205.67,1
+INV-100198,9/6/2025,Marketing Partners 35 Ltd,DE,PO-42927,7,3,Facilities item 762,Facilities,5,2183.69,10918.45,2074.51,1
+INV-100199,10/20/2025,Marketing Partners 12 Ltd,DE,PO-79400,30,1,Marketing item 734,Marketing,1,637.55,637.55,121.13,0
+INV-100199,10/20/2025,Marketing Partners 12 Ltd,DE,PO-79400,30,2,Marketing item 130,Marketing,1,215.91,215.91,41.02,0
+INV-100199,10/20/2025,Marketing Partners 12 Ltd,DE,PO-79400,30,3,Marketing item 693,Marketing,1,828.74,828.74,157.46,0
+INV-100199,10/20/2025,Marketing Partners 12 Ltd,DE,PO-79400,30,4,Marketing item 211,Marketing,1,400.68,400.68,76.13,0
+INV-100199,10/20/2025,Marketing Partners 12 Ltd,DE,PO-79400,30,5,Marketing item 405,Marketing,3,442.9,1328.7,252.45,0
+INV-100199,10/20/2025,Marketing Partners 12 Ltd,DE,PO-79400,30,6,Marketing item 200,Marketing,1,418.77,418.77,79.57,0
+INV-100199,10/20/2025,Marketing Partners 12 Ltd,DE,PO-79400,30,7,Marketing item 148,Marketing,2,535.33,1070.66,203.43,0
+INV-100199,10/20/2025,Marketing Partners 12 Ltd,DE,PO-79400,30,8,Consulting item 218,Consulting,29,194.96,5653.84,1074.23,0

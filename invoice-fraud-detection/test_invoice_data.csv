@@ -1,0 +1,6 @@
+invoice_number,invoice_date,vendor_name,vendor_country,po_number,payment_terms,line_number,description,item_category,quantity,unit_price,line_amount,tax_amount
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,1,Travel item 153,Travel,1,466.85,466.85,60.69
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,2,Travel item 604,Travel,4,492.92,1971.68,256.32
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,3,Travel item 495,Travel,1,293.62,293.62,38.17
+INV-100000,10/15/2025,Travel Partners 25 Ltd,CA,PO-42513,15,4,Logistics item 293,Logistics,8,55.88,447.04,58.12
+INV-100001,8/24/2025,IT Partners 17 Ltd,IN,PO-61077,30,1,IT Hardware item 747,IT Hardware,1,1389.21,1389.21,250.06

@@ -137,6 +137,23 @@ supervised-learning-agent metrics sample-demo
 
 Open `Data\sample-predict_predictions_metrics.csv`. It has two columns, `metric` and `value`. Accuracy, precision, recall, and F1 come from labeled rows set aside during training. The latest prediction batch adds the number scored and the counts per predicted class. If the prediction file contains known labels, the report also includes batch evaluation.
 
+## Invoice fraud detection example
+
+This example scores **invoice line items** for potential fraud. The [`invoice-fraud-detection`](invoice-fraud-detection/) folder contains two CSVs.
+
+- [`historical_invoices.csv`](invoice-fraud-detection/historical_invoices.csv) contains past invoice line items labeled in the `is_fraud` column.
+- [`test_invoice_data.csv`](invoice-fraud-detection/test_invoice_data.csv) contains new line items without fraud labels.
+
+Complete the setup above, then run these commands from the repository root. Grouping by `invoice_number` keeps all line items from one invoice together when splitting historical data for evaluation.
+
+```powershell
+supervised-learning-agent create invoice-fraud --description "Flags potentially fraudulent invoice line items" --train-csv ".\invoice-fraud-detection\historical_invoices.csv" --target is_fraud --group-column invoice_number
+supervised-learning-agent predict invoice-fraud --csv ".\invoice-fraud-detection\test_invoice_data.csv"
+supervised-learning-agent metrics invoice-fraud
+```
+
+Open `invoice-fraud-detection\test_invoice_data_predictions.csv` to see the predicted fraud label and class probabilities for each line item. Open `invoice-fraud-detection\test_invoice_data_predictions_metrics.csv` for precision, recall, and other metrics from held-out historical invoices, plus the number of new rows scored and how many received each label. The new rows have no known outcome, so their report contains prediction counts.
+
 ## Use your own data
 
 - Put your training and prediction CSVs in `Data`. Replace the two sample filenames in the demo commands.
