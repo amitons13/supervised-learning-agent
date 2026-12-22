@@ -167,3 +167,9 @@ To score one row, use `--row-json` in place of `--csv`. For example, in PowerShe
 ```powershell
 supervised-learning-agent predict sample-demo --row-json '{"signal":44,"region":"west","activity":9}'
 ```
+
+## Future work
+
+Expose the existing LangGraph and MCP workflow through an HTTP API. Another application could create a named classification agent by submitting a labeled CSV, an agent name and description, and the target column. The API could return a job ID so the caller can check progress while the agent is prepared and evaluated.
+
+Once the agent is ready, callers could submit one row or a CSV for prediction and download the predictions and metrics. The API would reuse the same validation, TabPFN classifier, and saved agent state as the CLI.
