@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supervised-learning-agent"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "langgraph>=0.6,<2",
+    "mcp>=1.12,<2",
+    "pandas>=2.2,<3",
+    "scikit-learn>=1.6,<1.8",
+    "tabpfn>=6,<7",
+]
+
+[project.scripts]
+supervised-learning-agent = "supervised_learning_agent.cli:main"

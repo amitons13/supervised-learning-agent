@@ -1,0 +1,10 @@
+/Data/
+/.tabpfn-models/
+/.supervised-learning/
+/.venv/
+/build/
+/dist/
+__pycache__/
+*.egg-info/
+*_predictions.csv
+*_metrics.csv
