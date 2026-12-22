@@ -7,14 +7,52 @@ Train a classification agent on a labeled CSV, score new rows, and export metric
 When you already have labeled rows in a CSV, such as invoices marked for fraud, you still need to check the data, estimate how well predictions generalize, and score new rows the same way each time. This tool turns those steps into three local commands.
 
 - `create` checks the CSV, sets up a named classifier, and evaluates it on labeled rows held aside for testing.
-- `predict` scores one row or a batch and adds a predicted class and class probabilities to the batch CSV.
+- `predict` scores one row or a batch and writes the predicted class and class probabilities to a new CSV for a batch.
 - `metrics` exports the test results and latest batch counts to a two-column CSV. Measuring accuracy on the latest batch requires its actual labels.
 
-## How TabPFN works
+## How tabular foundation models work
 
-TabPFN is a **prior-data fitted network**. During pretraining, a transformer sees many supervised learning tasks drawn from a distribution of mostly synthetic tables. In each task, it sees some rows with labels and learns to assign high probability to the correct labels of other rows. The distribution used to generate those tasks is the **prior**. It determines which kinds of patterns the model practices before it sees your data. [Molnar, *Tabular Foundation Models*, chapters 3–5 (PDF)](https://tabularfoundationmodels.com/downloads/tabular-foundation-models-christoph-molnar-A4.pdf#page=15)
+### Pretraining across many tasks
 
-When you score a new row, TabPFN uses your labeled examples as context and returns a probability for each class. This is **in-context learning**. In Bayesian terms, the model approximates the distribution of possible labels given the new row's features and the labeled examples. In this CLI, `create` prepares and saves that context and evaluates the classifier. TabPFN's pretrained weights stay fixed throughout. [Molnar, *Tabular Foundation Models*, chapters 3–4 (PDF)](https://tabularfoundationmodels.com/downloads/tabular-foundation-models-christoph-molnar-A4.pdf#page=17)
+TabPFN is a **prior-data fitted network**. Each pretraining task is a table with input columns, a target, and a split between labeled examples and rows whose labels the model must predict. Many of these tables are simulated. A task generator, called the **prior**, varies the relationships between columns and the noise in the data. Structural causal models are one way to generate those relationships. During pretraining, the transformer updates its weights to assign higher probabilities to the correct labels across the sampled tasks. [Molnar, *Tabular Foundation Models*, chapters 3 and 5 (PDF)](https://tabularfoundationmodels.com/downloads/tabular-foundation-models-christoph-molnar-A4.pdf#page=25)
+
+### From a table to predictions
+
+At prediction time, TabPFN receives the labeled examples and the new rows together. The known labels provide the **context**, and the target values for the new rows are unknown. A useful way to describe the transformer is in three steps.
+
+1. **Embed.** Turn features and available labels into vectors the network can process.
+2. **Transform.** Use attention across features and rows to update those vectors with information from the table and the labeled examples.
+3. **Decode.** Turn the representation of each new row's target into class scores and probabilities.
+
+This is **in-context learning**. The labeled examples change from one task to another while the pretrained weights stay fixed. The details of the embeddings and attention vary between model versions. [Molnar, *Tabular Foundation Models*, chapter 4 (PDF)](https://tabularfoundationmodels.com/downloads/tabular-foundation-models-christoph-molnar-A4.pdf#page=19)
+
+### A Bayesian interpretation
+
+If `D` contains the labeled examples and `x` is a new row, the model approximates `p(y | x, D)`, the probability of each possible label given the new row and the labeled examples. The prior describes the kinds of tasks seen during pretraining. The context supplies evidence about the task at hand. How well the resulting predictions generalize depends on the dataset, which is why this CLI evaluates on labeled rows it kept out of the context. [Molnar, *Tabular Foundation Models*, chapter 3 (PDF)](https://tabularfoundationmodels.com/downloads/tabular-foundation-models-christoph-molnar-A4.pdf#page=17)
+
+## Solution architecture
+
+The CLI starts a local MCP server process for each command. The LangGraph `StateGraph` determines which tools to call and in what order. Tool requests, progress updates, and results travel over standard input and output (stdio). TabPFN runs inside the MCP process using the local checkpoint.
+
+```mermaid
+flowchart TD
+    CLI["PowerShell CLI"] --> Graph["LangGraph workflow"]
+    Graph -->|"Tool requests over stdio"| MCP["Local MCP server"]
+    MCP -.->|"Progress and results"| Graph
+    Inputs["Training CSV or prediction input"] --> MCP
+    MCP -->|"Fit and score"| Model["TabPFN classifier"]
+    Weights["Local TabPFN checkpoint"] --> Model
+    MCP <-->|"Read and write"| State["Saved state for each named agent"]
+    MCP --> Files["Prediction and metrics CSVs"]
+```
+
+| Command | MCP tools | Data flow |
+| --- | --- | --- |
+| `create` | `prepare_training_csv` → `train_classifier` | Validate the CSV, drop rows with missing labels and exact duplicates, and reserve labeled rows for evaluation. Save the fitted context, expected columns, and evaluation results. |
+| `predict` | `predict` | Load the saved classifier, check the input columns, and score the new rows. For a batch, write a new predictions CSV and save a summary. |
+| `metrics` | `get_metrics` | Read saved evaluation results and the latest batch summary, write the two-column report, and return its path. |
+
+Each named agent has a folder under `.supervised-learning` with its settings, its fitted TabPFN state, and its latest batch summary when available. The foundation-model checkpoint is shared across agents. The saved state lets you close PowerShell after `create` and run `predict` or `metrics` later.
 
 ## 1. Download and open the project
 
